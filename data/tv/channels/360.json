@@ -1,0 +1,2145 @@
+{
+  "updated_at": "2026-12-05T14:59:11.795067Z",
+  "date": "2026-12-05",
+  "id": "360",
+  "name": "360°",
+  "programs": [
+    {
+      "title": "Будни",
+      "start": "00:00",
+      "end": "01:00",
+      "description": "Добро пожаловать в программу, где мы представляем самые важные и актуальные новости региона за неделю. Здесь вы найдете подробные репортажи и аналитические обзоры по всем ключевым сферам – от политики и экономики до культуры и спорта. Мы собрали самые значимые события, чтобы вы были в курсе всех гла",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "TNA Xplosion",
+      "start": "00:00",
+      "end": "01:00",
+      "description": "Highlights, matches and interviews with TNA superstars. Wrestling",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 1",
+      "start": "00:29",
+      "end": "02:04",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Sliktie puiši uz mūžu",
+      "start": "00:30",
+      "end": "03:05",
+      "description": "Kriminālkomēdija ar Vilu Smitu un Mārtinu Lorensu. Sliktie puiši dzīvo katrs savu dzīvi – Maikam ir pusmūža krīze, viņš braukā ar sporta automobiļiem un regulāri iekuļas nepatīkamās situācijās, bet Markuss ir nodibinājis ģimeni, kļuvis par policijas inspektoru un arvien biežāk sāk domāt par pensionē",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Violences dans le football: Et si on se calmait",
+      "start": "00:42",
+      "end": "02:00",
+      "description": "Violences dans le football : Et si on se calmait",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Взрослые люди",
+      "start": "00:55",
+      "end": "01:35",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "01:00",
+      "end": "01:30",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "High Stakes Poker",
+      "start": "01:00",
+      "end": "02:00",
+      "description": "Action from games of poker with cash at stake. Cards",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Интервью 360",
+      "start": "01:30",
+      "end": "02:00",
+      "description": "В центре внимания – самые острые и актуальные темы современности. Гости студии делятся личным опытом, рассказывают о своих взглядах и обсуждают важные события, которые затрагивают каждого из нас. Откровенные беседы, неожиданные признания и свежий взгляд на происходящее – все это делает программу нас",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "В движении 360",
+      "start": "01:35",
+      "end": "03:05",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "02:00",
+      "end": "02:30",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Plays of the Month – Countdown",
+      "start": "02:00",
+      "end": "02:30",
+      "description": "Highlighting the past month's best in daily sports moments. Anthology",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой ┊ 137",
+      "start": "02:04",
+      "end": "03:24",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "05/06/2027 En route pour Madrid",
+      "start": "02:13",
+      "end": "02:30",
+      "description": "5e journée : Paris-SG / AS Roma 05/06/2027 En route pour Madrid",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "В движении",
+      "start": "02:20",
+      "end": "03:50",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "02:30",
+      "end": "03:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Club Week-end",
+      "start": "02:30",
+      "end": "03:30",
+      "description": "Club Week-end",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "⋗ Hockey Central Saturday",
+      "start": "02:30",
+      "end": "03:00",
+      "description": "Coverage of hockey's biggest night with the latest news and analysis. Hosted by Ron MacLean. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Будни",
+      "start": "03:00",
+      "end": "04:00",
+      "description": "Добро пожаловать в программу, где мы представляем самые важные и актуальные новости региона за неделю. Здесь вы найдете подробные репортажи и аналитические обзоры по всем ключевым сферам – от политики и экономики до культуры и спорта. Мы собрали самые значимые события, чтобы вы были в курсе всех гла",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "⋗ NHL Hockey. Toronto Maple Leafs at Carolina Hurricanes",
+      "start": "03:00",
+      "end": "06:00",
+      "description": "The Carolina Hurricanes host the Toronto Maple Leafs in NHL regular-season play at Lenovo Center. Carolina have won two of the last three meetings between these Eastern Conference sides, including a 4-3 road win in Toronto last March. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Зима в Подмосковье 2026",
+      "start": "03:05",
+      "end": "06:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Pasaki to skaļi",
+      "start": "03:05",
+      "end": "04:05",
+      "description": "«Pasaki to skaļi» studijā satiksies draugi, kurus vieno viedas sarunas, savstarpēja sapratne, iedvesma un lielisks humors. Humoristam Jānim Skutelim paldies teiks viņa sens draugs mūziķis Arstarulsmirus. Šajā pasaulei tik traģiskajā laikā īpaši jānovērtē cilvēki līdzās, un ir svarīgi pateikt paldies",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой ┊ 138",
+      "start": "03:24",
+      "end": "05:01",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "On Board moto",
+      "start": "03:30",
+      "end": "03:51",
+      "description": "Grand Prix de Valence On Board moto",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Рекопись Подмосковья",
+      "start": "03:50",
+      "end": "04:35",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Rallye Club",
+      "start": "03:51",
+      "end": "04:24",
+      "description": "Le Var Rallye Club",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "04:00",
+      "end": "04:25",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Pasaki to skaļi",
+      "start": "04:05",
+      "end": "05:05",
+      "description": "«Pasaki to skaļi» studijā satiksies draugi, kurus vieno viedas sarunas, savstarpēja sapratne, iedvesma un lielisks humors. Humoristam Jānim Skutelim paldies teiks viņa sens draugs mūziķis Arstarulsmirus. Šajā pasaulei tik traģiskajā laikā īpaši jānovērtē cilvēki līdzās, un ir svarīgi pateikt paldies",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Formule 1: Grand Prix d'Abu Dhabi",
+      "start": "04:24",
+      "end": "06:04",
+      "description": "Grand Prix d'Abu Dhabi. Essais qualificatifs. Championnat du monde Formule 1 : Grand Prix d'Abu Dhabi",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "04:25",
+      "end": "05:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Город с историей",
+      "start": "04:35",
+      "end": "05:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "05:00",
+      "end": "05:30",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Будни",
+      "start": "05:00",
+      "end": "06:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 139",
+      "start": "05:01",
+      "end": "05:37",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Pasaki to skaļi",
+      "start": "05:05",
+      "end": "06:45",
+      "description": "«Pasaki to skaļi» studijā satiksies draugi, kurus vieno viedas sarunas, savstarpēja sapratne, iedvesma un lielisks humors. Humoristam Jānim Skutelim paldies teiks viņa sens draugs mūziķis Arstarulsmirus. Šajā pasaulei tik traģiskajā laikā īpaši jānovērtē cilvēki līdzās, un ir svarīgi pateikt paldies",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Рекопись Подмосковья",
+      "start": "05:30",
+      "end": "06:15",
+      "description": "Уникальная передача, посвященная богатой истории и культурному наследию Подмосковья. В каждом выпуске зрители имеют возможность познакомиться с малоизвестными фактами, историческими событиями и легендами, которые формировали облик этого живописного региона на протяжении веков. Россия",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 5",
+      "start": "05:37",
+      "end": "06:25",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "МузейON",
+      "start": "06:00",
+      "end": "07:20",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Простая медицина",
+      "start": "06:00",
+      "end": "06:25",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "⋗ NHL Hockey. Dallas Stars at Vancouver Canucks",
+      "start": "06:00",
+      "end": "09:00",
+      "description": "The Dallas Stars meet the Vancouver Canucks at Rogers Arena in NHL regular-season play. Dallas arrives after winning both recent trips to this building, including a 6-1 victory in March, while Vancouver defends home ice in Western Conference action. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Fin des programmes",
+      "start": "06:04",
+      "end": "09:00",
+      "description": "Fin des programmes",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Город с историей",
+      "start": "06:15",
+      "end": "06:30",
+      "description": "Краевед и урбанист Павел Гнилорыбов проведет вас по самым интересным уголкам Подмосковья. В каждом выпуске вы увидите уникальные исторические памятники, откроете для себя гастрономические изыски и узнаете об архитектурных достопримечательностях этих городов. Присоединяйтесь к нашему увлекательному п",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Вкусно 360",
+      "start": "06:25",
+      "end": "07:10",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 141",
+      "start": "06:25",
+      "end": "07:19",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "06:30",
+      "end": "07:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Kung Fu Panda: Izcilības leģendas",
+      "start": "06:45",
+      "end": "07:10",
+      "description": "Panda vārdā Po, pazīstams arī kā Pūķa Cīnītājs, ir slavens ar īpašajām cīņas mākslas prasmēm, ar ko viņš uzveicis pasaules līmeņa ļaundarus. Po piedzīvojumi turpinās – viņš trenējas, aizsargā, cīnās, māca, apmāca, reizēm klūp, bieži vien pārāk daudz runā un arī izklaidējas. Po tagad dzīvo Miera iele",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "07:00",
+      "end": "07:30",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Будни",
+      "start": "07:00",
+      "end": "08:00",
+      "description": "Добро пожаловать в программу, где мы представляем самые важные и актуальные новости региона за неделю. Здесь вы найдете подробные репортажи и аналитические обзоры по всем ключевым сферам – от политики и экономики до культуры и спорта. Мы собрали самые значимые события, чтобы вы были в курсе всех гла",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "High Stakes Poker",
+      "start": "07:00",
+      "end": "08:00",
+      "description": "Action from games of poker with cash at stake. Cards",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Kung Fu Panda: Izcilības leģendas",
+      "start": "07:10",
+      "end": "07:35",
+      "description": "Panda vārdā Po, pazīstams arī kā Pūķa Cīnītājs, ir slavens ar īpašajām cīņas mākslas prasmēm, ar ko viņš uzveicis pasaules līmeņa ļaundarus. Po piedzīvojumi turpinās – viņš trenējas, aizsargā, cīnās, māca, apmāca, reizēm klūp, bieži vien pārāk daudz runā un arī izklaidējas. Po tagad dzīvo Miera iele",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Внимание! Еда!",
+      "start": "07:10",
+      "end": "08:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 142",
+      "start": "07:19",
+      "end": "08:06",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Музей на диване",
+      "start": "07:20",
+      "end": "08:40",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Kung Fu Panda: Izcilības leģendas",
+      "start": "07:20",
+      "end": "07:45",
+      "description": "Panda vārdā Po, pazīstams arī kā Pūķa Cīnītājs, ir slavens ar īpašajām cīņas mākslas prasmēm, ar ko viņš uzveicis pasaules līmeņa ļaundarus. Po piedzīvojumi turpinās – viņš trenējas, aizsargā, cīnās, māca, apmāca, reizēm klūp, bieži vien pārāk daudz runā un arī izklaidējas. Po tagad dzīvo Miera iele",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "07:30",
+      "end": "08:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Kung Fu Panda: Izcilības leģendas",
+      "start": "07:35",
+      "end": "08:00",
+      "description": "Panda vārdā Po, pazīstams arī kā Pūķa Cīnītājs, ir slavens ar īpašajām cīņas mākslas prasmēm, ar ko viņš uzveicis pasaules līmeņa ļaundarus. Po piedzīvojumi turpinās – viņš trenējas, aizsargā, cīnās, māca, apmāca, reizēm klūp, bieži vien pārāk daudz runā un arī izklaidējas. Po tagad dzīvo Miera iele",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Ceļojums ar Saimonu Rīvu. Dienvidamerika",
+      "start": "07:45",
+      "end": "09:00",
+      "description": "Britu žurnālists un piedzīvojumu meklētājs Saimons Rīvs dodas ceļojumā pa Dienvidameriku, atklājot tās dabas brīnumus, kultūras daudzveidību un sociālās problēmas. Ceļojuma laikā Simons apmeklē tādas Dienvidamerikas valstis kā Brazīlija, Bolīvija, Paragvaja un Čīle. Viņš iepazīst vietējo iedzīvotāju",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Продовольственная программа",
+      "start": "07:45",
+      "end": "08:10",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Dzīve Tarongas zoodārzā",
+      "start": "08:00",
+      "end": "09:00",
+      "description": "Raidījuma 7. sezona aicina skatītājus aizkulisēs, kur Sidnejas ikoniskajā zooloģiskajā dārzā ik dienu risinās neparasti dzīvnieku glābšanas un aprūpes stāsti. No paaugstināta riska dzīvnieku transportēšanas un uzvedības aktivizēšanas līdz aizkustinošai izglābto iemītnieku laišanai brīvībā – šis ir i",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Будни",
+      "start": "08:00",
+      "end": "09:00",
+      "description": "Добро пожаловать в программу, где мы представляем самые важные и актуальные новости региона за неделю. Здесь вы найдете подробные репортажи и аналитические обзоры по всем ключевым сферам – от политики и экономики до культуры и спорта. Мы собрали самые значимые события, чтобы вы были в курсе всех гла",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Рекопись Подмосковья",
+      "start": "08:00",
+      "end": "09:00",
+      "description": "Уникальная передача, посвященная богатой истории и культурному наследию Подмосковья. В каждом выпуске зрители имеют возможность познакомиться с малоизвестными фактами, историческими событиями и легендами, которые формировали облик этого живописного региона на протяжении веков. Россия",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Misplays of the Month",
+      "start": "08:00",
+      "end": "08:30",
+      "description": "A look at the month's top bloopers. Miscellaneous",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Линия огня: История Мориса Диса ┊ 19",
+      "start": "08:06",
+      "end": "10:09",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 29",
+      "start": "08:09",
+      "end": "09:11",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Суперферма 360",
+      "start": "08:10",
+      "end": "08:35",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL's Best",
+      "start": "08:30",
+      "end": "09:00",
+      "description": "Showcasing plays from the NHL. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Город с историей",
+      "start": "08:35",
+      "end": "09:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Вкусно 360",
+      "start": "08:40",
+      "end": "10:05",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Gandrīz ideālas vakariņas",
+      "start": "09:00",
+      "end": "10:00",
+      "description": "Garšīgais ciemošanās šovs «Gandrīz ideālas vakariņas» atkal priecē skatītājus! Četri dalībnieki nedēļas garumā cits pie cita viesosies, gatavos vakariņas un centīsies pārsteigt ar gardiem ēdieniem, radošām idejām un īpašu vakara noskaņu. Taču ne vienmēr viss noritēs pēc plāna – amizanti starpgadījum",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "09:00",
+      "end": "09:25",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "За МКАДром",
+      "start": "09:00",
+      "end": "09:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "La matinale",
+      "start": "09:00",
+      "end": "10:00",
+      "description": "La matinale",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Misplays of the Month",
+      "start": "09:00",
+      "end": "09:30",
+      "description": "A look at the month's top bloopers. Miscellaneous",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "⋗ Sportsnet Central",
+      "start": "09:00",
+      "end": "09:30",
+      "description": "Canada's premier destination for sports and analysis. News",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 28",
+      "start": "09:11",
+      "end": "11:13",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "09:25",
+      "end": "10:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Семейный маршрут",
+      "start": "09:30",
+      "end": "10:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Voile: Grand Prix d'Abu Dhabi",
+      "start": "09:30",
+      "end": "11:30",
+      "description": "Grand Prix d'Abu Dhabi. 2e jour. Sail GP Voile : Grand Prix d'Abu Dhabi",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL's Best",
+      "start": "09:30",
+      "end": "10:00",
+      "description": "Showcasing plays from the NHL. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Plays of the Month – Countdown",
+      "start": "09:30",
+      "end": "10:00",
+      "description": "Highlighting the past month's best in daily sports moments. Anthology",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Gandrīz ideālas vakariņas",
+      "start": "10:00",
+      "end": "11:00",
+      "description": "Garšīgais ciemošanās šovs «Gandrīz ideālas vakariņas» atkal priecē skatītājus! Četri dalībnieki nedēļas garumā cits pie cita viesosies, gatavos vakariņas un centīsies pārsteigt ar gardiem ēdieniem, radošām idejām un īpašu vakara noskaņu. Taču ne vienmēr viss noritēs pēc plāna – amizanti starpgadījum",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Рекопись Подмосковья",
+      "start": "10:00",
+      "end": "11:00",
+      "description": "Уникальная передача, посвященная богатой истории и культурному наследию Подмосковья. В каждом выпуске зрители имеют возможность познакомиться с малоизвестными фактами, историческими событиями и легендами, которые формировали облик этого живописного региона на протяжении веков. Россия",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "La compile Zapsport 360",
+      "start": "10:00",
+      "end": "10:11",
+      "description": "La compile Zapsport 360",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Misplays of the Month",
+      "start": "10:00",
+      "end": "10:30",
+      "description": "A look at the month's top bloopers. Miscellaneous",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL Hockey. Winnipeg Jets at Vegas Golden Knights",
+      "start": "10:00",
+      "end": "12:00",
+      "description": "The Winnipeg Jets clash with the Vegas Golden Knights in NHL regular-season play at T-Mobile Arena. Looking to halt a three-game skid at 14-11 after a 6-5 loss to Utah on Dec. 2, Winnipeg faces Vegas in a Western Conference matchup in Las Vegas. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Дача 360",
+      "start": "10:05",
+      "end": "11:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой ┊ 22",
+      "start": "10:09",
+      "end": "11:10",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Formule 1: Grand Prix d'Abu Dhabi",
+      "start": "10:11",
+      "end": "11:37",
+      "description": "Grand Prix d'Abu Dhabi. Essais Libres 1. Championnat du monde Formule 1 : Grand Prix d'Abu Dhabi",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Погода для похода",
+      "start": "10:25",
+      "end": "10:50",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Погода для похода",
+      "start": "10:30",
+      "end": "11:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL's Best",
+      "start": "10:30",
+      "end": "11:00",
+      "description": "Showcasing plays from the NHL. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Погода на любой вкус",
+      "start": "10:50",
+      "end": "11:45",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Četri uz koferiem",
+      "start": "11:00",
+      "end": "12:30",
+      "description": "Sezonas pirmajā ceļojumā uz vampīru zemi Rumāniju dodas raiba slavenību kompānija: dziedātāja un sociālā uzņēmēja Liene Šomase, aktrise Kristīne Belicka, dziedošais policists Nikolajs Puzikovs un infektologs, kurš zina visu par COVID – Ņikita Trojanskis. Četrotne pabūs Rumānijas galvaspilsētā Bukare",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Dr. Sirmais",
+      "start": "11:00",
+      "end": "12:00",
+      "description": "Dr. Sirmais iedvesmos ģimenes savus iecienītākos ēdienus gatavot dažādāk, vienlaikus lētāk, ātrāk un gudrāk! Pie pavāra Mārtiņa Sirmā katru nedēļu viesosies kāda sabiedrībā atpazīstama persona kopā ar ģimeni, lai apspriestu savus ēšanas paradumus un kopīgi pagatavotu maltītes veselai darba nedēļai. ",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Квизтория",
+      "start": "11:00",
+      "end": "12:00",
+      "description": "Интеллектуальное состязание для тех, кто любит проверять свои знания и находить неожиданные ответы. Участникам предстоит пройти серию вопросов на самые разные темы, проявить эрудицию, логику и внимательность. Каждый раунд становится испытанием на скорость реакции и умение работать с информацией, а в",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Misplays of the Month",
+      "start": "11:00",
+      "end": "11:30",
+      "description": "A look at the month's top bloopers. Miscellaneous",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 50",
+      "start": "11:10",
+      "end": "12:16",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой",
+      "start": "11:13",
+      "end": "12:27",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "ИнDизайн",
+      "start": "11:30",
+      "end": "12:25",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Rallye Club",
+      "start": "11:30",
+      "end": "12:04",
+      "description": "Le Var Rallye Club",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL's Best",
+      "start": "11:30",
+      "end": "12:00",
+      "description": "Showcasing plays from the NHL. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Formule 1: Grand Prix d'Abu Dhabi",
+      "start": "11:37",
+      "end": "13:03",
+      "description": "Grand Prix d'Abu Dhabi. Essais Libres 2. Championnat du monde Formule 1 : Grand Prix d'Abu Dhabi",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Подмосковный нейротур",
+      "start": "11:45",
+      "end": "12:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Caur ērkšķiem uz…",
+      "start": "12:00",
+      "end": "14:00",
+      "description": "«Caur ērkšķiem uz…» fināls tuvojas, un sarunas par nākotni kļūst arvien personiskākas. Atbildes par sevi dalībnieces meklē gan rokraksta analīzē, gan Taro kārtīs – vai dzirdētais sakritīs ar to, kā viņas redz ceļabiedres? Atvadīšanās no kempera noslēdz zīmīgu ceļojuma posmu, bet iedvesmojoša tikšanā",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Новости 360",
+      "start": "12:00",
+      "end": "12:30",
+      "description": "Программа представляет собой ежедневное обновление новостей страны и региона, охватывая ключевые события в Москве и Московской области девять раз в день. В эфире вы увидите освещение политических, экономических и культурных событий, происходящих в столице и ее окрестностях. Россия",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Misplays of the Month",
+      "start": "12:00",
+      "end": "12:30",
+      "description": "A look at the month's top bloopers. Miscellaneous",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL Hockey. Tampa Bay Lightning at Ottawa Senators",
+      "start": "12:00",
+      "end": "14:00",
+      "description": "The Tampa Bay Lightning meet the Ottawa Senators at Canadian Tire Centre in Ottawa. Tampa Bay enters at 17-8-2 seeking to avenge a 6-2 defeat in November, while Atlantic Division leader Ottawa defends home ice in NHL regular-season play. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "On Board moto",
+      "start": "12:04",
+      "end": "12:25",
+      "description": "Grand Prix de Valence On Board moto",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Нет описания",
+      "start": "12:16",
+      "end": "12:48",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Всё просто!",
+      "start": "12:25",
+      "end": "15:20",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Débrief Moto",
+      "start": "12:25",
+      "end": "12:53",
+      "description": "Grand Prix de Valence Débrief Moto",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова",
+      "start": "12:27",
+      "end": "14:27",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Māmiņu klubs piedāvā – MĀJAS. ĢIMENE. MĒS",
+      "start": "12:30",
+      "end": "13:35",
+      "description": "«Māmiņu Klubs» atgriežas jaunā sezonā, jaunā veidolā, jaunā kanālā un ar plašāku skatījumu uz ģimenes dzīvi! Raidījums aug kopā ar saviem skatītājiem – līdzās gaidību, mazuļu un bērnu audzināšanas tēmām turpmāk runāsim arī par sievietes veselību un labsajūtu pēc 40 gadiem, attiecībām, pusaudžiem, ve",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Новости Московской области",
+      "start": "12:30",
+      "end": "13:00",
+      "description": "Ежедневная информационная программа, в которой представлены главные новости Подмосковья и Московской области. Мы освещаем свежие события и важные изменения в жизни региона, чтобы вы всегда были в курсе актуальных новостей и ключевых событий. Подключайтесь, чтобы не пропустить самое важное из жизни М",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Сделано в России",
+      "start": "12:30",
+      "end": "13:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL's Best",
+      "start": "12:30",
+      "end": "13:00",
+      "description": "Showcasing plays from the NHL. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Нет описания",
+      "start": "12:48",
+      "end": "13:55",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Zapsport 360",
+      "start": "12:53",
+      "end": "13:00",
+      "description": "Zapsport 360",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "13:00",
+      "end": "13:30",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Внимание! Еда!",
+      "start": "13:00",
+      "end": "13:20",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "La matinale",
+      "start": "13:00",
+      "end": "14:00",
+      "description": "La matinale",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Misplays of the Month",
+      "start": "13:00",
+      "end": "13:30",
+      "description": "A look at the month's top bloopers. Miscellaneous",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "On Board moto",
+      "start": "13:03",
+      "end": "13:24",
+      "description": "Grand Prix de Valence On Board moto",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Вкусно 360",
+      "start": "13:20",
+      "end": "14:05",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Détective Mathoux",
+      "start": "13:24",
+      "end": "14:15",
+      "description": "Détective Mathoux",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "13:30",
+      "end": "14:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL's Best",
+      "start": "13:30",
+      "end": "14:00",
+      "description": "Showcasing plays from the NHL. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Ceļot Bez Robežām 3",
+      "start": "13:35",
+      "end": "14:35",
+      "description": "Ceļot bez robežām rudens sezonā būs iespēja baudīt Eiropu no Ziemeļiem līdz Dienvidiem – no skaistajiem Lofotu salu kalnu skatiem līdz saulainajai Krētai. Kā jau ierasts, neiztiksim arī bez slēpošanas kūrortiem, un šoreiz tie būs trīs – Slovākijas Jasna un Itālijas Trentino reģiona kūrorti. Balkānu ",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Нет описания",
+      "start": "13:55",
+      "end": "14:25",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Amerikas smieklīgākie video: Dzīvnieki",
+      "start": "14:00",
+      "end": "15:00",
+      "description": "Pasaulē ik dienu notiek komiski, jocīgi, neizprotami un smieklīgi atgadījumi, tomēr tikai retajiem paveicas šos kadrus notvert videoformātā. Laiks pasmieties par neveiklībām, jokiem, izjokošanām, kļūmīgām situācijām, kuras iesūtījuši Amerikas iedzīvotāji, un šoreiz joku epicentrā ir neviens cits kā ",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Новости 360",
+      "start": "14:00",
+      "end": "14:05",
+      "description": "Программа представляет собой ежедневное обновление новостей страны и региона, охватывая ключевые события в Москве и Московской области девять раз в день. В эфире вы увидите освещение политических, экономических и культурных событий, происходящих в столице и ее окрестностях. Россия",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Moto GP: Grand Prix de Valence",
+      "start": "14:00",
+      "end": "14:53",
+      "description": "Grand Prix de Valence. Cérémonie des trophées. Championnat du monde de vitesse Moto GP : Grand Prix de Valence",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Sportsnet Central",
+      "start": "14:00",
+      "end": "15:00",
+      "description": "Canada's premier destination for sports and analysis. News",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Осень в подмосковье",
+      "start": "14:05",
+      "end": "14:35",
+      "description": "Приглашаем вас насладиться неповторимой атмосферой осени в Подмосковье, где природа предстает в своем самом ярком и красочном облике. В рамках нашего специального проекта мы откроем для вас уникальные уголки этого живописного региона, предложив увлекательные маршруты пеших прогулок, прогулок на вело",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Чудо-Люда",
+      "start": "14:05",
+      "end": "14:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Sports Week-end",
+      "start": "14:15",
+      "end": "15:00",
+      "description": "Sports Week-end",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Нет описания",
+      "start": "14:25",
+      "end": "14:46",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой ┊ 127",
+      "start": "14:27",
+      "end": "15:27",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Погода на любой вкус",
+      "start": "14:30",
+      "end": "15:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Komisārs Reksis Vīnē",
+      "start": "14:35",
+      "end": "16:35",
+      "description": "Pasaulē slavenākais četrkājainais detektīvs Reksis atgriežas pie savām saknēm – skaistajā Vīnē, kur kopā ar partneri, detektīvu Maksu Šteineru, risinās pat vissarežģītākās krimināllietas. Ar savu aso ožu, izcilo intuīciju un apbrīnojamo atjautību Reksis spēj uziet pēdas noziedzniekiem, pirms citiem ",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Интервью 360",
+      "start": "14:35",
+      "end": "15:00",
+      "description": "В центре внимания – самые острые и актуальные темы современности. Гости студии делятся личным опытом, рассказывают о своих взглядах и обсуждают важные события, которые затрагивают каждого из нас. Откровенные беседы, неожиданные признания и свежий взгляд на происходящее – все это делает программу нас",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Нет описания",
+      "start": "14:46",
+      "end": "15:11",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Intérieur sport",
+      "start": "14:53",
+      "end": "15:20",
+      "description": "Intérieur sport",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Džeimss Bonds. Kazino Royale",
+      "start": "15:00",
+      "end": "18:00",
+      "description": "Spiega Džeimsa Bonda misija sākas kazino Royale. Bondam jāuzvar pokera spēlē, lai atmaskotu «Le Chiffre», teroristu slepeno finansētāju. Pie pokera galda satiekas mīlestība, varaskāre, godaprāts, intrigas un naids. Spēle izvēršas ārpus kazino galda un spēlētāji tajā paliek arvien vairāk, riskējot ar",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Город с историей",
+      "start": "15:00",
+      "end": "15:30",
+      "description": "Краевед и урбанист Павел Гнилорыбов проведет вас по самым интересным уголкам Подмосковья. В каждом выпуске вы увидите уникальные исторические памятники, откроете для себя гастрономические изыски и узнаете об архитектурных достопримечательностях этих городов. Присоединяйтесь к нашему увлекательному п",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Зима в Подмосковье",
+      "start": "15:00",
+      "end": "15:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Zapsport 360",
+      "start": "15:00",
+      "end": "15:02",
+      "description": "Zapsport 360",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Misplays of the Month",
+      "start": "15:00",
+      "end": "15:30",
+      "description": "A look at the month's top bloopers. Miscellaneous",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL Hockey. Toronto Maple Leafs at Carolina Hurricanes",
+      "start": "15:00",
+      "end": "17:00",
+      "description": "The Carolina Hurricanes host the Toronto Maple Leafs in NHL regular-season play at Lenovo Center. Carolina have won two of the last three meetings between these Eastern Conference sides, including a 4-3 road win in Toronto last March. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "La clinique des sports",
+      "start": "15:02",
+      "end": "16:20",
+      "description": "Ugo Mola La clinique des sports",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Нет описания",
+      "start": "15:11",
+      "end": "15:49",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Дача 360",
+      "start": "15:20",
+      "end": "16:45",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "05/06/2027 En route pour Madrid",
+      "start": "15:20",
+      "end": "15:35",
+      "description": "5e journée : Paris-SG / AS Roma 05/06/2027 En route pour Madrid",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "The Люди ┊ 128",
+      "start": "15:27",
+      "end": "16:57",
+      "description": "это авторский YouTube-канал российского журналиста и трэвел-блогера Антона Лядова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "15:30",
+      "end": "16:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Четыре реки",
+      "start": "15:30",
+      "end": "15:55",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Семь веков Сергия Радонежского",
+      "start": "15:30",
+      "end": "17:10",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL's Best",
+      "start": "15:30",
+      "end": "16:00",
+      "description": "Showcasing plays from the NHL. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Les acrobates du football",
+      "start": "15:35",
+      "end": "16:03",
+      "description": "Les acrobates du football",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Дача 360",
+      "start": "15:45",
+      "end": "17:15",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой ┊ 31",
+      "start": "15:49",
+      "end": "17:16",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Шутки в сторону…",
+      "start": "15:55",
+      "end": "16:20",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Будни",
+      "start": "16:00",
+      "end": "17:00",
+      "description": "Добро пожаловать в программу, где мы представляем самые важные и актуальные новости региона за неделю. Здесь вы найдете подробные репортажи и аналитические обзоры по всем ключевым сферам – от политики и экономики до культуры и спорта. Мы собрали самые значимые события, чтобы вы были в курсе всех гла",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Итоги недели",
+      "start": "16:00",
+      "end": "17:00",
+      "description": "Информационно-аналитическая программа о том, что действительно важно. Главные новости, важные события страны и мира, а также итоги подходящей к концу недели. Самые актуальные и обсуждаемые темы в каждом выпуске. Экспертные мнения и аналитика. Оставайтесь в курсе событий! Вед: Владимир Чернышев. Росс",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Misplays of the Month",
+      "start": "16:00",
+      "end": "16:30",
+      "description": "A look at the month's top bloopers. Miscellaneous",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Strikers",
+      "start": "16:03",
+      "end": "16:55",
+      "description": "Episode 1 Strikers",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Рекопись Подмосковья",
+      "start": "16:20",
+      "end": "17:10",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Rugby: Top 14",
+      "start": "16:20",
+      "end": "18:33",
+      "description": "Rugby. Top 14. 11e journée Rugby : Top 14",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL's Best",
+      "start": "16:30",
+      "end": "17:00",
+      "description": "Showcasing plays from the NHL. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Amerikas smieklīgākie video: Dzīvnieki",
+      "start": "16:35",
+      "end": "17:15",
+      "description": "Pasaulē ik dienu notiek komiski, jocīgi, neizprotami un smieklīgi atgadījumi, tomēr tikai retajiem paveicas šos kadrus notvert videoformātā. Laiks pasmieties par neveiklībām, jokiem, izjokošanām, kļūmīgām situācijām, kuras iesūtījuši Amerikas iedzīvotāji, un šoreiz joku epicentrā ir neviens cits kā ",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "ИнDизайн",
+      "start": "16:45",
+      "end": "17:40",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Football: Premier League",
+      "start": "16:55",
+      "end": "19:03",
+      "description": "Football. Premier League. 14e journée Football : Premier League",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "The Люди ┊ 129",
+      "start": "16:57",
+      "end": "17:51",
+      "description": "это авторский YouTube-канал российского журналиста и трэвел-блогера Антона Лядова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Интервью 360",
+      "start": "17:00",
+      "end": "17:25",
+      "description": "В центре внимания – самые острые и актуальные темы современности. Гости студии делятся личным опытом, рассказывают о своих взглядах и обсуждают важные события, которые затрагивают каждого из нас. Откровенные беседы, неожиданные признания и свежий взгляд на происходящее – все это делает программу нас",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "TNA iMPACT!",
+      "start": "17:00",
+      "end": "19:00",
+      "description": "The Triple Threat Revolver returns to determine the next challenger to the TNA World Title; Jason Hotch defends the International Championship against Fabian Aichner and Gabby Forza faces Zoey Serrano! Nic Nemeth, Frankie Kazarian, Mike Santana. Wrestling",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL Hockey. Dallas Stars at Vancouver Canucks",
+      "start": "17:00",
+      "end": "19:00",
+      "description": "The Dallas Stars meet the Vancouver Canucks at Rogers Arena in NHL regular-season play. Dallas arrives after winning both recent trips to this building, including a 6-1 victory in March, while Vancouver defends home ice in Western Conference action. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Гостеприимство с Еленой Маньенан",
+      "start": "17:10",
+      "end": "18:05",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Квизтория",
+      "start": "17:10",
+      "end": "18:05",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "ИнDизайн",
+      "start": "17:15",
+      "end": "18:05",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Titānu cīņa",
+      "start": "17:15",
+      "end": "19:20",
+      "description": "Sems Vortingtons, Liams Nīsons un Ralfs Fainss piedzīvojum filmā par titānu cīņām. Persejs – starp cilvēkiem uzaudzis dievu dēls, nespējis nosargāt savu ģimeni no ļaunā pazemes valdnieka, piekrīt stāties bīstamas misijas galvgalī. Perseja uzdevums ir uzveikt pazemes valdnieku, pirms viņš atņem varu ",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "The Люди ┊ 33",
+      "start": "17:16",
+      "end": "18:35",
+      "description": "это авторский YouTube-канал российского журналиста и трэвел-блогера Антона Лядова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "17:25",
+      "end": "18:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Всё просто!",
+      "start": "17:40",
+      "end": "18:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой ┊ 130",
+      "start": "17:51",
+      "end": "19:06",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Komisārs Reksis Vīnē",
+      "start": "18:00",
+      "end": "20:00",
+      "description": "Pasaulē slavenākais četrkājainais detektīvs Reksis atgriežas pie savām saknēm – skaistajā Vīnē, kur kopā ar partneri, detektīvu Maksu Šteineru, risinās pat vissarežģītākās krimināllietas. Ar savu aso ožu, izcilo intuīciju un apbrīnojamo atjautību Reksis spēj uziet pēdas noziedzniekiem, pirms citiem ",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "18:00",
+      "end": "18:30",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Всё просто!",
+      "start": "18:05",
+      "end": "18:55",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "д/с Это Китай! 4 ┊ 2",
+      "start": "18:05",
+      "end": "18:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "д/с Это Китай! 4 ┊ 5",
+      "start": "18:05",
+      "end": "18:35",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Внимание! Еда!",
+      "start": "18:30",
+      "end": "18:55",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "18:30",
+      "end": "19:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "д/с Это Китай! 4 ┊ 3",
+      "start": "18:30",
+      "end": "19:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Voile: Grand Prix d'Abu Dhabi",
+      "start": "18:33",
+      "end": "20:33",
+      "description": "Grand Prix d'Abu Dhabi. 2e jour. Sail GP Voile : Grand Prix d'Abu Dhabi",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "д/с Это Китай! 4 ┊ 6",
+      "start": "18:35",
+      "end": "19:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой ┊ 34",
+      "start": "18:35",
+      "end": "19:47",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "За МКАДром",
+      "start": "18:55",
+      "end": "19:20",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Внимание! Еда!",
+      "start": "18:55",
+      "end": "19:20",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Новости Московской области",
+      "start": "19:00",
+      "end": "19:30",
+      "description": "Ежедневная информационная программа, в которой представлены главные новости Подмосковья и Московской области. Мы освещаем свежие события и важные изменения в жизни региона, чтобы вы всегда были в курсе актуальных новостей и ключевых событий. Подключайтесь, чтобы не пропустить самое важное из жизни М",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "д/с Это Китай! 4 ┊ 4",
+      "start": "19:00",
+      "end": "19:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "д/с Это Китай! ┊ 1",
+      "start": "19:00",
+      "end": "19:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "⋗ UFC Fight Night: Adesanya vs. Kopylov – Prelims",
+      "start": "19:00",
+      "end": "21:00",
+      "description": "Modestino Rodrigues vs. Matthieu Letho-Duclos, middleweight; Mateusz Rebecki vs. Elves Brener, lightweight; Abdul Hussein vs. Hecher Sosa, bantamweight; Uran Satybaldiev vs. Ivan Gnizditskiy, light heavyweight. From The Venue in Riyadh, Saudi Arabia. Martial Arts",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL Hockey. Winnipeg Jets at Vegas Golden Knights",
+      "start": "19:00",
+      "end": "21:00",
+      "description": "The Winnipeg Jets clash with the Vegas Golden Knights in NHL regular-season play at T-Mobile Arena. Looking to halt a three-game skid at 14-11 after a 6-5 loss to Utah on Dec. 2, Winnipeg faces Vegas in a Western Conference matchup in Las Vegas. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Zapsport 360",
+      "start": "19:03",
+      "end": "19:10",
+      "description": "Zapsport 360",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "The Люди ┊ 131",
+      "start": "19:06",
+      "end": "20:31",
+      "description": "это авторский YouTube-канал российского журналиста и трэвел-блогера Антона Лядова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "On Board moto",
+      "start": "19:10",
+      "end": "19:31",
+      "description": "Grand Prix de Valence On Board moto",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Город с историей",
+      "start": "19:20",
+      "end": "19:50",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "За МКАДром",
+      "start": "19:20",
+      "end": "19:45",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Limuzīns dāvanā",
+      "start": "19:20",
+      "end": "20:25",
+      "description": "Lielais fināls ir klāt! Visas sezonas garumā viņi meloja, blefoja, veidoja slepenas vienošanās, nodeva sabiedrotos, riskēja un centās soli pa solim pietuvoties vienam mērķim – noskaidrot, pie kura atrodas liktenīgā limuzīna atslēga. Dikļu pilī nekas nav bijis pašsaprotams. Draudzība vienā vakarā var",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Интервью 360",
+      "start": "19:30",
+      "end": "20:00",
+      "description": "В центре внимания – самые острые и актуальные темы современности. Гости студии делятся личным опытом, рассказывают о своих взглядах и обсуждают важные события, которые затрагивают каждого из нас. Откровенные беседы, неожиданные признания и свежий взгляд на происходящее – все это делает программу нас",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Росгвардия. В особых условиях",
+      "start": "19:30",
+      "end": "19:40",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "д/с Это Китай! ┊ 2",
+      "start": "19:30",
+      "end": "20:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Débrief Moto",
+      "start": "19:31",
+      "end": "20:00",
+      "description": "Grand Prix de Valence Débrief Moto",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Подкаст. Герои",
+      "start": "19:40",
+      "end": "20:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Город с историей",
+      "start": "19:45",
+      "end": "20:15",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "В поисках самых красивых гор и озер на земле Кыргызстан",
+      "start": "19:47",
+      "end": "21:03",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Погода на любой вкус",
+      "start": "19:50",
+      "end": "20:15",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Izklausies redzēts",
+      "start": "20:00",
+      "end": "22:40",
+      "description": "Šovā «Izklausies redzēts» pienācis izšķirošais brīdis – pusfināls, kurā noskaidrosies trīs dalībnieki, kuri līdzšinējo raidījumu laikā ieguvuši visvairāk punktu gan no žūrijas, gan saviem konkurentiem un izcīnīs vietu lielajā finālā! Šajā emocijām bagātajā vakarā pastāvīgajiem žūrijas locekļiem Jāni",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Новости 360",
+      "start": "20:00",
+      "end": "20:30",
+      "description": "Программа представляет собой ежедневное обновление новостей страны и региона, охватывая ключевые события в Москве и Московской области девять раз в день. В эфире вы увидите освещение политических, экономических и культурных событий, происходящих в столице и ее окрестностях. Россия",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Sports Week-end",
+      "start": "20:00",
+      "end": "20:45",
+      "description": "Sports Week-end",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Зима в Подмосковье 2026",
+      "start": "20:15",
+      "end": "20:40",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Погода на любой вкус",
+      "start": "20:15",
+      "end": "20:40",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Ceļot Bez Robežām 3",
+      "start": "20:25",
+      "end": "21:30",
+      "description": "Ceļot bez robežām rudens sezonā būs iespēja baudīt Eiropu no Ziemeļiem līdz Dienvidiem – no skaistajiem Lofotu salu kalnu skatiem līdz saulainajai Krētai. Kā jau ierasts, neiztiksim arī bez slēpošanas kūrortiem, un šoreiz tie būs trīs – Slovākijas Jasna un Itālijas Trentino reģiona kūrorti. Balkānu ",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "20:30",
+      "end": "20:55",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Документальный фильм",
+      "start": "20:30",
+      "end": "20:55",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 132",
+      "start": "20:31",
+      "end": "21:18",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "On Board moto",
+      "start": "20:33",
+      "end": "20:54",
+      "description": "Grand Prix de Valence On Board moto",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Поездка со вкусом",
+      "start": "20:40",
+      "end": "21:05",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Зима в Подмосковье 2026",
+      "start": "20:40",
+      "end": "21:10",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Formule 1: Grand Prix d'Abu Dhabi",
+      "start": "20:45",
+      "end": "22:31",
+      "description": "Grand Prix d'Abu Dhabi. La course. Championnat du monde Formule 1 : Grand Prix d'Abu Dhabi",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Fractionné Moto",
+      "start": "20:54",
+      "end": "21:00",
+      "description": "L'importance de la respiration en MotoGP Fractionné Moto",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Интервью 360",
+      "start": "20:55",
+      "end": "21:25",
+      "description": "В центре внимания – самые острые и актуальные темы современности. Гости студии делятся личным опытом, рассказывают о своих взглядах и обсуждают важные события, которые затрагивают каждого из нас. Откровенные беседы, неожиданные признания и свежий взгляд на происходящее – все это делает программу нас",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Вопрос науки",
+      "start": "20:55",
+      "end": "21:25",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Sports Week-end",
+      "start": "21:00",
+      "end": "21:30",
+      "description": "Sports Week-end",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "⋗ UFC Fight Night: Adesanya vs. Kopylov",
+      "start": "21:00",
+      "end": "00:00",
+      "description": "Levan Chokheli vs. Islam Dulatov, welterweight; Luke Riley vs. Gabriel Santos, featherweight; Ian Machado Garry vs. Yaroslav Amosov, welterweight; Israel Adesanya vs. Roman Kopylov, middleweight. From The Venue in Riyadh, Saudi Arabia. Martial Arts",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "NHL Hockey. Tampa Bay Lightning at Ottawa Senators",
+      "start": "21:00",
+      "end": "23:00",
+      "description": "The Tampa Bay Lightning meet the Ottawa Senators at Canadian Tire Centre in Ottawa. Tampa Bay enters at 17-8-2 seeking to avenge a 6-2 defeat in November, while Atlantic Division leader Ottawa defends home ice in NHL regular-season play. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Казахстан дикая красота природы",
+      "start": "21:03",
+      "end": "21:44",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Шестое чувство",
+      "start": "21:05",
+      "end": "21:55",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Поездка со вкусом",
+      "start": "21:10",
+      "end": "21:35",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 133",
+      "start": "21:18",
+      "end": "22:24",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "21:25",
+      "end": "22:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Шестое чувство",
+      "start": "21:25",
+      "end": "23:10",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Četri uz koferiem",
+      "start": "21:30",
+      "end": "23:00",
+      "description": "Sezonas pirmajā ceļojumā uz vampīru zemi Rumāniju dodas raiba slavenību kompānija: dziedātāja un sociālā uzņēmēja Liene Šomase, aktrise Kristīne Belicka, dziedošais policists Nikolajs Puzikovs un infektologs, kurš zina visu par COVID – Ņikita Trojanskis. Četrotne pabūs Rumānijas galvaspilsētā Bukare",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Zapsport 360",
+      "start": "21:30",
+      "end": "21:33",
+      "description": "Zapsport 360",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Formule 1: Grand Prix d'Abu Dhabi",
+      "start": "21:33",
+      "end": "22:59",
+      "description": "Grand Prix d'Abu Dhabi. Essais libres 3. Championnat du monde Formule 1 : Grand Prix d'Abu Dhabi",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Шестое чувство",
+      "start": "21:35",
+      "end": "23:10",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Я самая красивая страна ближнего востока",
+      "start": "21:44",
+      "end": "22:17",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Джентльмены предпочитают",
+      "start": "21:55",
+      "end": "22:45",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "22:00",
+      "end": "22:30",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "48 часов в диких племенах Эфиопии",
+      "start": "22:17",
+      "end": "23:12",
+      "description": "Короткометражные фильмы на фантастические темы",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 134",
+      "start": "22:24",
+      "end": "23:26",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Интервью 360",
+      "start": "22:30",
+      "end": "23:00",
+      "description": "В центре внимания – самые острые и актуальные темы современности. Гости студии делятся личным опытом, рассказывают о своих взглядах и обсуждают важные события, которые затрагивают каждого из нас. Откровенные беседы, неожиданные признания и свежий взгляд на происходящее – все это делает программу нас",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Formula One, le mag",
+      "start": "22:31",
+      "end": "23:04",
+      "description": "Grand Prix d'Abu Dhabi Formula One, le mag",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Grāmatvedis",
+      "start": "22:40",
+      "end": "01:15",
+      "description": "Kristians ir izcils matemātiķis, kurš vairāk spēj pieķerties skaitļiem, ne cilvēkiem. Mazpilsētas grāmatvedības firmas aizsegā viņš strādā narkobaroniem, ieroču tirgoņu un citu kriminālu organizāciju labā, legalizējot nelikumīgi iegūto naudu. Kad jaunāko robotikas tehnoloģiju uzņēmums lūdz Kristiānu",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Лепта",
+      "start": "22:45",
+      "end": "23:55",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Formule 1: Grand Prix d'Abu Dhabi",
+      "start": "22:59",
+      "end": "00:42",
+      "description": "Grand Prix d'Abu Dhabi. Essais qualificatifs. Championnat du monde Formule 1 : Grand Prix d'Abu Dhabi",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Atmaksas stunda",
+      "start": "23:00",
+      "end": "00:30",
+      "description": "Kriss Vons atgriežas dzimtajā pilsētā, ko viņš uzreiz pēc skolas beigšanas pirms 8 gadiem pameta, lai dotos dienēt ASV armijā. Nevienu nebrīdinājis par savu atgriešanos, viņš ir šokēts un apbēdināts par to, ko ierauga – agrāk mierpilnā pilsēta ir pārvērtusies līdz nepazīšanai, tagad tajā zeļ noziedz",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "23:00",
+      "end": "23:30",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "High Stakes Poker",
+      "start": "23:00",
+      "end": "00:00",
+      "description": "Action from games of poker with cash at stake. Cards",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "MMA: ARES Fighting Championship",
+      "start": "23:04",
+      "end": "00:37",
+      "description": "ARES Fighting Championship. ARES 45. Les temps forts MMA : ARES Fighting Championship",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Лепта",
+      "start": "23:10",
+      "end": "00:10",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Экспедиция",
+      "start": "23:10",
+      "end": "02:20",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Зимний Памир – одна из самых высокогорных и суровых дорог в мире",
+      "start": "23:12",
+      "end": "23:56",
+      "description": "Короткометражные фильмы на фантастические темы",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой ┊ 135",
+      "start": "23:26",
+      "end": "00:29",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Интервью 360",
+      "start": "23:30",
+      "end": "23:50",
+      "description": "В центре внимания – самые острые и актуальные темы современности. Гости студии делятся личным опытом, рассказывают о своих взглядах и обсуждают важные события, которые затрагивают каждого из нас. Откровенные беседы, неожиданные признания и свежий взгляд на происходящее – все это делает программу нас",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Публицистическая программа",
+      "start": "23:50",
+      "end": "00:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Гостеприимство с Еленой Маньенан",
+      "start": "23:55",
+      "end": "00:55",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой",
+      "start": "23:56",
+      "end": "01:15",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
+      "genre": "",
+      "source": "xmltv"
+    }
+  ],
+  "programs_count": 267
+}
