@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:01:33.349762Z",
+  "updated_at": "2026-12-06T14:58:03.243556Z",
   "date": "2026-12-06",
   "channels": [
     {
@@ -17,7 +17,7 @@
     {
       "id": "u",
       "name": "Ю",
-      "programs_count": 23618,
+      "programs_count": 24278,
       "url": "channels/u.json"
     },
     {
@@ -71,7 +71,7 @@
     {
       "id": "che",
       "name": "Че",
-      "programs_count": 880,
+      "programs_count": 917,
       "url": "channels/che.json"
     },
     {
@@ -143,7 +143,7 @@
     {
       "id": "312-serial",
       "name": "312-serial",
-      "programs_count": 9,
+      "programs_count": 11,
       "url": "channels/312-serial.json"
     },
     {
@@ -177,6 +177,24 @@
       "url": "channels/49kanal.json"
     },
     {
+      "id": "4ever-cinema",
+      "name": "4ever-cinema",
+      "programs_count": 10,
+      "url": "channels/4ever-cinema.json"
+    },
+    {
+      "id": "4ever-drama",
+      "name": "4ever-drama",
+      "programs_count": 10,
+      "url": "channels/4ever-drama.json"
+    },
+    {
+      "id": "4ever-theater",
+      "name": "4ever-theater",
+      "programs_count": 10,
+      "url": "channels/4ever-theater.json"
+    },
+    {
       "id": "4kanal-piatnica",
       "name": "4kanal-piatnica",
       "programs_count": 42,
@@ -191,7 +209,7 @@
     {
       "id": "5-am",
       "name": "5-am",
-      "programs_count": 18,
+      "programs_count": 20,
       "url": "channels/5-am.json"
     },
     {
@@ -209,7 +227,7 @@
     {
       "id": "5kanal-karaganda",
       "name": "5kanal-karaganda",
-      "programs_count": 28,
+      "programs_count": 33,
       "url": "channels/5kanal-karaganda.json"
     },
     {
@@ -293,7 +311,7 @@
     {
       "id": "8tv-lv",
       "name": "8tv-lv",
-      "programs_count": 14,
+      "programs_count": 15,
       "url": "channels/8tv-lv.json"
     },
     {
@@ -335,7 +353,7 @@
     {
       "id": "a-spor-tr",
       "name": "a-spor-tr",
-      "programs_count": 12,
+      "programs_count": 10,
       "url": "channels/a-spor-tr.json"
     },
     {
@@ -377,7 +395,7 @@
     {
       "id": "afontovo-kr",
       "name": "afontovo-kr",
-      "programs_count": 19,
+      "programs_count": 20,
       "url": "channels/afontovo-kr.json"
     },
     {
@@ -403,6 +421,12 @@
       "name": "aiva",
       "programs_count": 34,
       "url": "channels/aiva.json"
+    },
+    {
+      "id": "ajara-tv",
+      "name": "ajara-tv",
+      "programs_count": 23,
+      "url": "channels/ajara-tv.json"
     },
     {
       "id": "aktis",
@@ -563,7 +587,7 @@
     {
       "id": "ren",
       "name": "РЕН ТВ",
-      "programs_count": 794,
+      "programs_count": 799,
       "url": "channels/ren.json"
     },
     {
@@ -575,7 +599,7 @@
     {
       "id": "aris24",
       "name": "aris24",
-      "programs_count": 15,
+      "programs_count": 31,
       "url": "channels/aris24.json"
     },
     {
@@ -659,7 +683,7 @@
     {
       "id": "atv-media",
       "name": "atv-media",
-      "programs_count": 23,
+      "programs_count": 24,
       "url": "channels/atv-media.json"
     },
     {
@@ -857,7 +881,7 @@
     {
       "id": "mir",
       "name": "МИР",
-      "programs_count": 936,
+      "programs_count": 1096,
       "url": "channels/mir.json"
     },
     {
@@ -1035,6 +1059,12 @@
       "url": "channels/bein-sports-1-singap.json"
     },
     {
+      "id": "bein-sports-1-tr",
+      "name": "bein-sports-1-tr",
+      "programs_count": 10,
+      "url": "channels/bein-sports-1-tr.json"
+    },
+    {
       "id": "bein-sports-2-en",
       "name": "bein-sports-2-en",
       "programs_count": 13,
@@ -1053,6 +1083,12 @@
       "url": "channels/bein-sports-2-singap.json"
     },
     {
+      "id": "bein-sports-2-tr",
+      "name": "bein-sports-2-tr",
+      "programs_count": 11,
+      "url": "channels/bein-sports-2-tr.json"
+    },
+    {
       "id": "bein-sports-3-hk",
       "name": "bein-sports-3-hk",
       "programs_count": 13,
@@ -1063,6 +1099,18 @@
       "name": "bein-sports-3-singap",
       "programs_count": 14,
       "url": "channels/bein-sports-3-singap.json"
+    },
+    {
+      "id": "bein-sports-3-tr",
+      "name": "bein-sports-3-tr",
+      "programs_count": 10,
+      "url": "channels/bein-sports-3-tr.json"
+    },
+    {
+      "id": "bein-sports-4k",
+      "name": "bein-sports-4k",
+      "programs_count": 7,
+      "url": "channels/bein-sports-4k.json"
     },
     {
       "id": "bein-sports-ca",
@@ -1077,10 +1125,22 @@
       "url": "channels/bein-sports-fta.json"
     },
     {
+      "id": "bein-sports-max-1-tr",
+      "name": "bein-sports-max-1-tr",
+      "programs_count": 8,
+      "url": "channels/bein-sports-max-1-tr.json"
+    },
+    {
       "id": "bein-sports-max-10-f",
       "name": "bein-sports-max-10-f",
       "programs_count": 5,
       "url": "channels/bein-sports-max-10-f.json"
+    },
+    {
+      "id": "bein-sports-max-2-tr",
+      "name": "bein-sports-max-2-tr",
+      "programs_count": 9,
+      "url": "channels/bein-sports-max-2-tr.json"
     },
     {
       "id": "bein-sports-max-4-fr",
@@ -1541,13 +1601,13 @@
     {
       "id": "box-sportcast-live1",
       "name": "box-sportcast-live1",
-      "programs_count": 5,
+      "programs_count": 6,
       "url": "channels/box-sportcast-live1.json"
     },
     {
       "id": "box-sportcast-live2",
       "name": "box-sportcast-live2",
-      "programs_count": 6,
+      "programs_count": 5,
       "url": "channels/box-sportcast-live2.json"
     },
     {
@@ -1559,13 +1619,13 @@
     {
       "id": "box-sportcast-live4",
       "name": "box-sportcast-live4",
-      "programs_count": 3,
+      "programs_count": 2,
       "url": "channels/box-sportcast-live4.json"
     },
     {
       "id": "box-sportcast-live5",
       "name": "box-sportcast-live5",
-      "programs_count": 2,
+      "programs_count": 1,
       "url": "channels/box-sportcast-live5.json"
     },
     {
@@ -1763,7 +1823,7 @@
     {
       "id": "bst-bratsk",
       "name": "bst-bratsk",
-      "programs_count": 15,
+      "programs_count": 22,
       "url": "channels/bst-bratsk.json"
     },
     {
@@ -1925,7 +1985,7 @@
     {
       "id": "canal-pl-pl-fr",
       "name": "canal-pl-pl-fr",
-      "programs_count": 20,
+      "programs_count": 18,
       "url": "channels/canal-pl-pl-fr.json"
     },
     {
@@ -2267,7 +2327,7 @@
     {
       "id": "cinemax-kg",
       "name": "cinemax-kg",
-      "programs_count": 6,
+      "programs_count": 7,
       "url": "channels/cinemax-kg.json"
     },
     {
@@ -2291,7 +2351,7 @@
     {
       "id": "cityedem-kinoazia",
       "name": "cityedem-kinoazia",
-      "programs_count": 4,
+      "programs_count": 9,
       "url": "channels/cityedem-kinoazia.json"
     },
     {
@@ -2315,277 +2375,277 @@
     {
       "id": "cityedem-telenov",
       "name": "cityedem-telenov",
-      "programs_count": 3,
+      "programs_count": 36,
       "url": "channels/cityedem-telenov.json"
     },
     {
       "id": "clarity4k-anime",
       "name": "clarity4k-anime",
-      "programs_count": 2,
+      "programs_count": 11,
       "url": "channels/clarity4k-anime.json"
     },
     {
       "id": "clarity4k-asia",
       "name": "clarity4k-asia",
-      "programs_count": 3,
+      "programs_count": 14,
       "url": "channels/clarity4k-asia.json"
     },
     {
       "id": "clarity4k-avtomaster",
       "name": "clarity4k-avtomaster",
-      "programs_count": 31,
+      "programs_count": 63,
       "url": "channels/clarity4k-avtomaster.json"
     },
     {
       "id": "clarity4k-boevik",
       "name": "clarity4k-boevik",
-      "programs_count": 2,
+      "programs_count": 8,
       "url": "channels/clarity4k-boevik.json"
     },
     {
       "id": "clarity4k-boevikvhs",
       "name": "clarity4k-boevikvhs",
-      "programs_count": 3,
+      "programs_count": 8,
       "url": "channels/clarity4k-boevikvhs.json"
     },
     {
       "id": "clarity4k-cinema001-",
       "name": "clarity4k-cinema001-",
-      "programs_count": 3,
+      "programs_count": 9,
       "url": "channels/clarity4k-cinema001-.json"
     },
     {
       "id": "clarity4k-cinema002-",
       "name": "clarity4k-cinema002-",
-      "programs_count": 3,
+      "programs_count": 9,
       "url": "channels/clarity4k-cinema002-.json"
     },
     {
       "id": "clarity4k-cinema003-",
       "name": "clarity4k-cinema003-",
-      "programs_count": 3,
+      "programs_count": 8,
       "url": "channels/clarity4k-cinema003-.json"
     },
     {
       "id": "clarity4k-cinema004-",
       "name": "clarity4k-cinema004-",
-      "programs_count": 3,
+      "programs_count": 8,
       "url": "channels/clarity4k-cinema004-.json"
     },
     {
       "id": "clarity4k-cinema005-",
       "name": "clarity4k-cinema005-",
-      "programs_count": 2,
+      "programs_count": 10,
       "url": "channels/clarity4k-cinema005-.json"
     },
     {
       "id": "clarity4k-cinema006-",
       "name": "clarity4k-cinema006-",
-      "programs_count": 2,
+      "programs_count": 10,
       "url": "channels/clarity4k-cinema006-.json"
     },
     {
       "id": "clarity4k-cinema007-",
       "name": "clarity4k-cinema007-",
-      "programs_count": 2,
+      "programs_count": 8,
       "url": "channels/clarity4k-cinema007-.json"
     },
     {
       "id": "clarity4k-cinema008-",
       "name": "clarity4k-cinema008-",
-      "programs_count": 1,
+      "programs_count": 7,
       "url": "channels/clarity4k-cinema008-.json"
     },
     {
       "id": "clarity4k-cinema009-",
       "name": "clarity4k-cinema009-",
-      "programs_count": 4,
+      "programs_count": 9,
       "url": "channels/clarity4k-cinema009-.json"
     },
     {
       "id": "clarity4k-cinema010-",
       "name": "clarity4k-cinema010-",
-      "programs_count": 3,
+      "programs_count": 10,
       "url": "channels/clarity4k-cinema010-.json"
     },
     {
       "id": "clarity4k-comedya-vh",
       "name": "clarity4k-comedya-vh",
-      "programs_count": 2,
+      "programs_count": 10,
       "url": "channels/clarity4k-comedya-vh.json"
     },
     {
       "id": "clarity4k-dramy",
       "name": "clarity4k-dramy",
-      "programs_count": 4,
+      "programs_count": 10,
       "url": "channels/clarity4k-dramy.json"
     },
     {
       "id": "clarity4k-edinoborst",
       "name": "clarity4k-edinoborst",
-      "programs_count": 5,
+      "programs_count": 16,
       "url": "channels/clarity4k-edinoborst.json"
     },
     {
       "id": "clarity4k-fantastik",
       "name": "clarity4k-fantastik",
-      "programs_count": 3,
+      "programs_count": 10,
       "url": "channels/clarity4k-fantastik.json"
     },
     {
       "id": "clarity4k-fantastik-",
       "name": "clarity4k-fantastik-",
-      "programs_count": 2,
+      "programs_count": 8,
       "url": "channels/clarity4k-fantastik-.json"
     },
     {
       "id": "clarity4k-fentezy",
       "name": "clarity4k-fentezy",
-      "programs_count": 2,
+      "programs_count": 7,
       "url": "channels/clarity4k-fentezy.json"
     },
     {
       "id": "clarity4k-galaxyfilm",
       "name": "clarity4k-galaxyfilm",
-      "programs_count": 2,
+      "programs_count": 9,
       "url": "channels/clarity4k-galaxyfilm.json"
     },
     {
       "id": "clarity4k-gamefilm",
       "name": "clarity4k-gamefilm",
-      "programs_count": 1,
+      "programs_count": 7,
       "url": "channels/clarity4k-gamefilm.json"
     },
     {
       "id": "clarity4k-hboseries",
       "name": "clarity4k-hboseries",
-      "programs_count": 5,
+      "programs_count": 19,
       "url": "channels/clarity4k-hboseries.json"
     },
     {
       "id": "clarity4k-istoriivre",
       "name": "clarity4k-istoriivre",
-      "programs_count": 3,
+      "programs_count": 10,
       "url": "channels/clarity4k-istoriivre.json"
     },
     {
       "id": "clarity4k-kinidetiss",
       "name": "clarity4k-kinidetiss",
-      "programs_count": 5,
+      "programs_count": 16,
       "url": "channels/clarity4k-kinidetiss.json"
     },
     {
       "id": "clarity4k-kinofransh",
       "name": "clarity4k-kinofransh",
-      "programs_count": 3,
+      "programs_count": 5,
       "url": "channels/clarity4k-kinofransh.json"
     },
     {
       "id": "clarity4k-kinonowink",
       "name": "clarity4k-kinonowink",
-      "programs_count": 3,
+      "programs_count": 10,
       "url": "channels/clarity4k-kinonowink.json"
     },
     {
       "id": "clarity4k-kinoszarm",
       "name": "clarity4k-kinoszarm",
-      "programs_count": 3,
+      "programs_count": 11,
       "url": "channels/clarity4k-kinoszarm.json"
     },
     {
       "id": "clarity4k-komedia",
       "name": "clarity4k-komedia",
-      "programs_count": 3,
+      "programs_count": 11,
       "url": "channels/clarity4k-komedia.json"
     },
     {
       "id": "clarity4k-komediasss",
       "name": "clarity4k-komediasss",
-      "programs_count": 7,
+      "programs_count": 26,
       "url": "channels/clarity4k-komediasss.json"
     },
     {
       "id": "clarity4k-marvel",
       "name": "clarity4k-marvel",
-      "programs_count": 2,
+      "programs_count": 9,
       "url": "channels/clarity4k-marvel.json"
     },
     {
       "id": "clarity4k-molkom",
       "name": "clarity4k-molkom",
-      "programs_count": 3,
+      "programs_count": 12,
       "url": "channels/clarity4k-molkom.json"
     },
     {
       "id": "clarity4k-nashekino",
       "name": "clarity4k-nashekino",
-      "programs_count": 3,
+      "programs_count": 10,
       "url": "channels/clarity4k-nashekino.json"
     },
     {
       "id": "clarity4k-netflix",
       "name": "clarity4k-netflix",
-      "programs_count": 2,
+      "programs_count": 9,
       "url": "channels/clarity4k-netflix.json"
     },
     {
       "id": "clarity4k-relaxkamin",
       "name": "clarity4k-relaxkamin",
-      "programs_count": 123,
+      "programs_count": 263,
       "url": "channels/clarity4k-relaxkamin.json"
     },
     {
       "id": "clarity4k-retroskazk",
       "name": "clarity4k-retroskazk",
-      "programs_count": 9,
+      "programs_count": 29,
       "url": "channels/clarity4k-retroskazk.json"
     },
     {
       "id": "clarity4k-sdelanowss",
       "name": "clarity4k-sdelanowss",
-      "programs_count": 6,
+      "programs_count": 13,
       "url": "channels/clarity4k-sdelanowss.json"
     },
     {
       "id": "clarity4k-semejny",
       "name": "clarity4k-semejny",
-      "programs_count": 3,
+      "programs_count": 11,
       "url": "channels/clarity4k-semejny.json"
     },
     {
       "id": "clarity4k-teatr",
       "name": "clarity4k-teatr",
-      "programs_count": 2,
+      "programs_count": 10,
       "url": "channels/clarity4k-teatr.json"
     },
     {
       "id": "clarity4k-thriller",
       "name": "clarity4k-thriller",
-      "programs_count": 2,
+      "programs_count": 8,
       "url": "channels/clarity4k-thriller.json"
     },
     {
       "id": "clarity4k-waltdisney",
       "name": "clarity4k-waltdisney",
-      "programs_count": 3,
+      "programs_count": 11,
       "url": "channels/clarity4k-waltdisney.json"
     },
     {
       "id": "clarity4k-western",
       "name": "clarity4k-western",
-      "programs_count": 2,
+      "programs_count": 8,
       "url": "channels/clarity4k-western.json"
     },
     {
       "id": "clarity4k-zapal",
       "name": "clarity4k-zapal",
-      "programs_count": 13,
+      "programs_count": 22,
       "url": "channels/clarity4k-zapal.json"
     },
     {
       "id": "cnl-amerika",
       "name": "cnl-amerika",
-      "programs_count": 2,
+      "programs_count": 34,
       "url": "channels/cnl-amerika.json"
     },
     {
@@ -2651,7 +2711,7 @@
     {
       "id": "cosmote-sport6-gr",
       "name": "cosmote-sport6-gr",
-      "programs_count": 12,
+      "programs_count": 17,
       "url": "channels/cosmote-sport6-gr.json"
     },
     {
@@ -2735,7 +2795,7 @@
     {
       "id": "dazn-f1-es",
       "name": "dazn-f1-es",
-      "programs_count": 14,
+      "programs_count": 13,
       "url": "channels/dazn-f1-es.json"
     },
     {
@@ -2765,13 +2825,13 @@
     {
       "id": "dazn1-es",
       "name": "dazn1-es",
-      "programs_count": 9,
+      "programs_count": 8,
       "url": "channels/dazn1-es.json"
     },
     {
       "id": "dazn2-es",
       "name": "dazn2-es",
-      "programs_count": 5,
+      "programs_count": 6,
       "url": "channels/dazn2-es.json"
     },
     {
@@ -2809,6 +2869,12 @@
       "name": "detectivejam",
       "programs_count": 4,
       "url": "channels/detectivejam.json"
+    },
+    {
+      "id": "detekt-kd",
+      "name": "detekt-kd",
+      "programs_count": 3,
+      "url": "channels/detekt-kd.json"
     },
     {
       "id": "detkino-tviksel",
@@ -3011,7 +3077,7 @@
     {
       "id": "perviy",
       "name": "Первый канал",
-      "programs_count": 340,
+      "programs_count": 342,
       "url": "channels/perviy.json"
     },
     {
@@ -3083,7 +3149,7 @@
     {
       "id": "domochag-kz",
       "name": "domochag-kz",
-      "programs_count": 24,
+      "programs_count": 23,
       "url": "channels/domochag-kz.json"
     },
     {
@@ -3287,7 +3353,7 @@
     {
       "id": "eltr-kg",
       "name": "eltr-kg",
-      "programs_count": 15,
+      "programs_count": 17,
       "url": "channels/eltr-kg.json"
     },
     {
@@ -3299,7 +3365,7 @@
     {
       "id": "enisey-region",
       "name": "enisey-region",
-      "programs_count": 15,
+      "programs_count": 18,
       "url": "channels/enisey-region.json"
     },
     {
@@ -4175,7 +4241,7 @@
     {
       "id": "halyk-arna",
       "name": "halyk-arna",
-      "programs_count": 22,
+      "programs_count": 23,
       "url": "channels/halyk-arna.json"
     },
     {
@@ -4349,7 +4415,7 @@
     {
       "id": "idman",
       "name": "idman",
-      "programs_count": 12,
+      "programs_count": 13,
       "url": "channels/idman.json"
     },
     {
@@ -4445,7 +4511,7 @@
     {
       "id": "islandiya",
       "name": "islandiya",
-      "programs_count": 11,
+      "programs_count": 10,
       "url": "channels/islandiya.json"
     },
     {
@@ -4529,7 +4595,7 @@
     {
       "id": "k1-kinopoisk",
       "name": "k1-kinopoisk",
-      "programs_count": 5,
+      "programs_count": 19,
       "url": "channels/k1-kinopoisk.json"
     },
     {
@@ -4829,13 +4895,13 @@
     {
       "id": "kernel-aladdin",
       "name": "kernel-aladdin",
-      "programs_count": 44,
+      "programs_count": 47,
       "url": "channels/kernel-aladdin.json"
     },
     {
       "id": "kernel-alica",
       "name": "kernel-alica",
-      "programs_count": 69,
+      "programs_count": 74,
       "url": "channels/kernel-alica.json"
     },
     {
@@ -4847,67 +4913,67 @@
     {
       "id": "kernel-barbosk",
       "name": "kernel-barbosk",
-      "programs_count": 196,
+      "programs_count": 208,
       "url": "channels/kernel-barbosk.json"
     },
     {
       "id": "kernel-ben10",
       "name": "kernel-ben10",
-      "programs_count": 81,
+      "programs_count": 87,
       "url": "channels/kernel-ben10.json"
     },
     {
       "id": "kernel-carevny",
       "name": "kernel-carevny",
-      "programs_count": 51,
+      "programs_count": 157,
       "url": "channels/kernel-carevny.json"
     },
     {
       "id": "kernel-chipndale",
       "name": "kernel-chipndale",
-      "programs_count": 42,
+      "programs_count": 45,
       "url": "channels/kernel-chipndale.json"
     },
     {
       "id": "kernel-doktor",
       "name": "kernel-doktor",
-      "programs_count": 20,
+      "programs_count": 21,
       "url": "channels/kernel-doktor.json"
     },
     {
       "id": "kernel-drakony",
       "name": "kernel-drakony",
-      "programs_count": 43,
+      "programs_count": 46,
       "url": "channels/kernel-drakony.json"
     },
     {
       "id": "kernel-fiksiki",
       "name": "kernel-fiksiki",
-      "programs_count": 143,
+      "programs_count": 153,
       "url": "channels/kernel-fiksiki.json"
     },
     {
       "id": "kernel-finferb",
       "name": "kernel-finferb",
-      "programs_count": 44,
+      "programs_count": 47,
       "url": "channels/kernel-finferb.json"
     },
     {
       "id": "kernel-geroj",
       "name": "kernel-geroj",
-      "programs_count": 9,
+      "programs_count": 10,
       "url": "channels/kernel-geroj.json"
     },
     {
       "id": "kernel-girls",
       "name": "kernel-girls",
-      "programs_count": 113,
+      "programs_count": 119,
       "url": "channels/kernel-girls.json"
     },
     {
       "id": "kernel-gravityfalls",
       "name": "kernel-gravityfalls",
-      "programs_count": 45,
+      "programs_count": 48,
       "url": "channels/kernel-gravityfalls.json"
     },
     {
@@ -4919,13 +4985,13 @@
     {
       "id": "kernel-interny",
       "name": "kernel-interny",
-      "programs_count": 39,
+      "programs_count": 42,
       "url": "channels/kernel-interny.json"
     },
     {
       "id": "kernel-komedia",
       "name": "kernel-komedia",
-      "programs_count": 10,
+      "programs_count": 11,
       "url": "channels/kernel-komedia.json"
     },
     {
@@ -4937,37 +5003,37 @@
     {
       "id": "kernel-ladybag",
       "name": "kernel-ladybag",
-      "programs_count": 42,
+      "programs_count": 45,
       "url": "channels/kernel-ladybag.json"
     },
     {
       "id": "kernel-lego",
       "name": "kernel-lego",
-      "programs_count": 85,
+      "programs_count": 89,
       "url": "channels/kernel-lego.json"
     },
     {
       "id": "kernel-lilo",
       "name": "kernel-lilo",
-      "programs_count": 44,
+      "programs_count": 47,
       "url": "channels/kernel-lilo.json"
     },
     {
       "id": "kernel-magia",
       "name": "kernel-magia",
-      "programs_count": 9,
+      "programs_count": 10,
       "url": "channels/kernel-magia.json"
     },
     {
       "id": "kernel-malenkyponi",
       "name": "kernel-malenkyponi",
-      "programs_count": 35,
+      "programs_count": 38,
       "url": "channels/kernel-malenkyponi.json"
     },
     {
       "id": "kernel-malysh",
       "name": "kernel-malysh",
-      "programs_count": 128,
+      "programs_count": 136,
       "url": "channels/kernel-malysh.json"
     },
     {
@@ -4979,25 +5045,25 @@
     {
       "id": "kernel-marvelser",
       "name": "kernel-marvelser",
-      "programs_count": 22,
+      "programs_count": 24,
       "url": "channels/kernel-marvelser.json"
     },
     {
       "id": "kernel-mashaimedved",
       "name": "kernel-mashaimedved",
-      "programs_count": 132,
+      "programs_count": 140,
       "url": "channels/kernel-mashaimedved.json"
     },
     {
       "id": "kernel-mimimishki",
       "name": "kernel-mimimishki",
-      "programs_count": 174,
+      "programs_count": 185,
       "url": "channels/kernel-mimimishki.json"
     },
     {
       "id": "kernel-minifors",
       "name": "kernel-minifors",
-      "programs_count": 76,
+      "programs_count": 81,
       "url": "channels/kernel-minifors.json"
     },
     {
@@ -5009,61 +5075,61 @@
     {
       "id": "kernel-piespatrol",
       "name": "kernel-piespatrol",
-      "programs_count": 43,
+      "programs_count": 45,
       "url": "channels/kernel-piespatrol.json"
     },
     {
       "id": "kernel-robots",
       "name": "kernel-robots",
-      "programs_count": 48,
+      "programs_count": 53,
       "url": "channels/kernel-robots.json"
     },
     {
       "id": "kernel-shkodniki",
       "name": "kernel-shkodniki",
-      "programs_count": 41,
+      "programs_count": 43,
       "url": "channels/kernel-shkodniki.json"
     },
     {
       "id": "kernel-smeshariki",
       "name": "kernel-smeshariki",
-      "programs_count": 148,
+      "programs_count": 157,
       "url": "channels/kernel-smeshariki.json"
     },
     {
       "id": "kernel-speed",
       "name": "kernel-speed",
-      "programs_count": 45,
+      "programs_count": 47,
       "url": "channels/kernel-speed.json"
     },
     {
       "id": "kernel-spiderman",
       "name": "kernel-spiderman",
-      "programs_count": 45,
+      "programs_count": 48,
       "url": "channels/kernel-spiderman.json"
     },
     {
       "id": "kernel-svaty",
       "name": "kernel-svaty",
-      "programs_count": 19,
+      "programs_count": 20,
       "url": "channels/kernel-svaty.json"
     },
     {
       "id": "kernel-tomjerry",
       "name": "kernel-tomjerry",
-      "programs_count": 143,
+      "programs_count": 150,
       "url": "channels/kernel-tomjerry.json"
     },
     {
       "id": "kernel-trikota",
       "name": "kernel-trikota",
-      "programs_count": 187,
+      "programs_count": 198,
       "url": "channels/kernel-trikota.json"
     },
     {
       "id": "kernel-vinni",
       "name": "kernel-vinni",
-      "programs_count": 43,
+      "programs_count": 46,
       "url": "channels/kernel-vinni.json"
     },
     {
@@ -5075,7 +5141,7 @@
     {
       "id": "kernel-zvezdnyevojny",
       "name": "kernel-zvezdnyevojny",
-      "programs_count": 43,
+      "programs_count": 46,
       "url": "channels/kernel-zvezdnyevojny.json"
     },
     {
@@ -5183,7 +5249,7 @@
     {
       "id": "kinoboevik-kz",
       "name": "kinoboevik-kz",
-      "programs_count": 7,
+      "programs_count": 8,
       "url": "channels/kinoboevik-kz.json"
     },
     {
@@ -5233,6 +5299,12 @@
       "name": "kinokomedia-int",
       "programs_count": 11,
       "url": "channels/kinokomedia-int.json"
+    },
+    {
+      "id": "kinolaffka",
+      "name": "kinolaffka",
+      "programs_count": 4,
+      "url": "channels/kinolaffka.json"
     },
     {
       "id": "kinoliving",
@@ -5359,6 +5431,12 @@
       "name": "kinoxit-int",
       "programs_count": 10,
       "url": "channels/kinoxit-int.json"
+    },
+    {
+      "id": "kinozelezo",
+      "name": "kinozelezo",
+      "programs_count": 2,
+      "url": "channels/kinozelezo.json"
     },
     {
       "id": "kion-xit",
@@ -5679,6 +5757,12 @@
       "url": "channels/liberty-disney.json"
     },
     {
+      "id": "liberty-drama-4k-hdr",
+      "name": "liberty-drama-4k-hdr",
+      "programs_count": 9,
+      "url": "channels/liberty-drama-4k-hdr.json"
+    },
+    {
       "id": "liberty-dreamworks",
       "name": "liberty-dreamworks",
       "programs_count": 11,
@@ -5851,6 +5935,12 @@
       "name": "liberty-skazki",
       "programs_count": 10,
       "url": "channels/liberty-skazki.json"
+    },
+    {
+      "id": "liberty-svaty",
+      "name": "liberty-svaty",
+      "programs_count": 21,
+      "url": "channels/liberty-svaty.json"
     },
     {
       "id": "liberty-trillery",
@@ -6255,6 +6345,12 @@
       "url": "channels/minijam.json"
     },
     {
+      "id": "minikago-tr",
+      "name": "minikago-tr",
+      "programs_count": 64,
+      "url": "channels/minikago-tr.json"
+    },
+    {
       "id": "minimax-007",
       "name": "minimax-007",
       "programs_count": 8,
@@ -6275,7 +6371,7 @@
     {
       "id": "minimax-boevik",
       "name": "minimax-boevik",
-      "programs_count": 3,
+      "programs_count": 11,
       "url": "channels/minimax-boevik.json"
     },
     {
@@ -6395,7 +6491,7 @@
     {
       "id": "minimax-lesson",
       "name": "minimax-lesson",
-      "programs_count": 117,
+      "programs_count": 150,
       "url": "channels/minimax-lesson.json"
     },
     {
@@ -6437,13 +6533,13 @@
     {
       "id": "minimax-ms-toons",
       "name": "minimax-ms-toons",
-      "programs_count": 24,
+      "programs_count": 49,
       "url": "channels/minimax-ms-toons.json"
     },
     {
       "id": "minimax-newfilm1",
       "name": "minimax-newfilm1",
-      "programs_count": 6,
+      "programs_count": 10,
       "url": "channels/minimax-newfilm1.json"
     },
     {
@@ -6863,7 +6959,7 @@
     {
       "id": "moto-drive",
       "name": "moto-drive",
-      "programs_count": 42,
+      "programs_count": 39,
       "url": "channels/moto-drive.json"
     },
     {
@@ -7379,7 +7475,7 @@
     {
       "id": "nomadtv-kg",
       "name": "nomadtv-kg",
-      "programs_count": 15,
+      "programs_count": 16,
       "url": "channels/nomadtv-kg.json"
     },
     {
@@ -7415,7 +7511,7 @@
     {
       "id": "nova-sport",
       "name": "nova-sport",
-      "programs_count": 1,
+      "programs_count": 12,
       "url": "channels/nova-sport.json"
     },
     {
@@ -7641,6 +7737,12 @@
       "url": "channels/ntk-niagan.json"
     },
     {
+      "id": "ntk-zelenogorsk",
+      "name": "ntk-zelenogorsk",
+      "programs_count": 9,
+      "url": "channels/ntk-zelenogorsk.json"
+    },
+    {
       "id": "ntm",
       "name": "ntm",
       "programs_count": 25,
@@ -7649,7 +7751,7 @@
     {
       "id": "nts-irbit",
       "name": "nts-irbit",
-      "programs_count": 61,
+      "programs_count": 69,
       "url": "channels/nts-irbit.json"
     },
     {
@@ -7685,7 +7787,7 @@
     {
       "id": "oasis-alienandpredat",
       "name": "oasis-alienandpredat",
-      "programs_count": 1,
+      "programs_count": 9,
       "url": "channels/oasis-alienandpredat.json"
     },
     {
@@ -7705,6 +7807,18 @@
       "name": "oasis-biography",
       "programs_count": 12,
       "url": "channels/oasis-biography.json"
+    },
+    {
+      "id": "oasis-blocks",
+      "name": "oasis-blocks",
+      "programs_count": 26,
+      "url": "channels/oasis-blocks.json"
+    },
+    {
+      "id": "oasis-celentanobrand",
+      "name": "oasis-celentanobrand",
+      "programs_count": 9,
+      "url": "channels/oasis-celentanobrand.json"
     },
     {
       "id": "oasis-comedy",
@@ -7773,6 +7887,12 @@
       "url": "channels/oasis-fantastika.json"
     },
     {
+      "id": "oasis-fishing",
+      "name": "oasis-fishing",
+      "programs_count": 23,
+      "url": "channels/oasis-fishing.json"
+    },
+    {
       "id": "oasis-fitness",
       "name": "oasis-fitness",
       "programs_count": 254,
@@ -7809,6 +7929,12 @@
       "url": "channels/oasis-latinamerica.json"
     },
     {
+      "id": "oasis-learnchinese",
+      "name": "oasis-learnchinese",
+      "programs_count": 71,
+      "url": "channels/oasis-learnchinese.json"
+    },
+    {
       "id": "oasis-learnenglish",
       "name": "oasis-learnenglish",
       "programs_count": 12,
@@ -7843,6 +7969,12 @@
       "name": "oasis-melodrama",
       "programs_count": 9,
       "url": "channels/oasis-melodrama.json"
+    },
+    {
+      "id": "oasis-miyadzaki",
+      "name": "oasis-miyadzaki",
+      "programs_count": 10,
+      "url": "channels/oasis-miyadzaki.json"
     },
     {
       "id": "oasis-oldhorrors",
@@ -8433,6 +8565,12 @@
       "url": "channels/osetia-iryston.json"
     },
     {
+      "id": "osh-tv-kg",
+      "name": "osh-tv-kg",
+      "programs_count": 11,
+      "url": "channels/osh-tv-kg.json"
+    },
+    {
       "id": "ostwest",
       "name": "ostwest",
       "programs_count": 23,
@@ -8459,7 +8597,7 @@
     {
       "id": "otr",
       "name": "ОТР",
-      "programs_count": 202,
+      "programs_count": 206,
       "url": "channels/otr.json"
     },
     {
@@ -8477,7 +8615,7 @@
     {
       "id": "otyrar-tv",
       "name": "otyrar-tv",
-      "programs_count": 21,
+      "programs_count": 22,
       "url": "channels/otyrar-tv.json"
     },
     {
@@ -8717,7 +8855,7 @@
     {
       "id": "piatnica-20-kg",
       "name": "piatnica-20-kg",
-      "programs_count": 5,
+      "programs_count": 6,
       "url": "channels/piatnica-20-kg.json"
     },
     {
@@ -8765,25 +8903,25 @@
     {
       "id": "pink-ero-1-rs",
       "name": "pink-ero-1-rs",
-      "programs_count": 10,
+      "programs_count": 7,
       "url": "channels/pink-ero-1-rs.json"
     },
     {
       "id": "pink-ero-2-rs",
       "name": "pink-ero-2-rs",
-      "programs_count": 8,
+      "programs_count": 6,
       "url": "channels/pink-ero-2-rs.json"
     },
     {
       "id": "pink-ero-3-rs",
       "name": "pink-ero-3-rs",
-      "programs_count": 9,
+      "programs_count": 10,
       "url": "channels/pink-ero-3-rs.json"
     },
     {
       "id": "pink-ero-4-rs",
       "name": "pink-ero-4-rs",
-      "programs_count": 10,
+      "programs_count": 8,
       "url": "channels/pink-ero-4-rs.json"
     },
     {
@@ -8987,13 +9125,13 @@
     {
       "id": "polsat-sport",
       "name": "polsat-sport",
-      "programs_count": 7,
+      "programs_count": 8,
       "url": "channels/polsat-sport.json"
     },
     {
       "id": "polsat-sport-extra",
       "name": "polsat-sport-extra",
-      "programs_count": 8,
+      "programs_count": 10,
       "url": "channels/polsat-sport-extra.json"
     },
     {
@@ -9005,25 +9143,25 @@
     {
       "id": "polsat-sport-news",
       "name": "polsat-sport-news",
-      "programs_count": 7,
+      "programs_count": 8,
       "url": "channels/polsat-sport-news.json"
     },
     {
       "id": "polsat-sport-pr1",
       "name": "polsat-sport-pr1",
-      "programs_count": 3,
+      "programs_count": 13,
       "url": "channels/polsat-sport-pr1.json"
     },
     {
       "id": "polsat-sport-pr2",
       "name": "polsat-sport-pr2",
-      "programs_count": 3,
+      "programs_count": 11,
       "url": "channels/polsat-sport-pr2.json"
     },
     {
       "id": "polsat-sport-pr3",
       "name": "polsat-sport-pr3",
-      "programs_count": 8,
+      "programs_count": 10,
       "url": "channels/polsat-sport-pr3.json"
     },
     {
@@ -9035,7 +9173,7 @@
     {
       "id": "polsat-sport-pr5",
       "name": "polsat-sport-pr5",
-      "programs_count": 5,
+      "programs_count": 8,
       "url": "channels/polsat-sport-pr5.json"
     },
     {
@@ -9149,7 +9287,7 @@
     {
       "id": "prim24",
       "name": "prim24",
-      "programs_count": 10,
+      "programs_count": 16,
       "url": "channels/prim24.json"
     },
     {
@@ -9317,7 +9455,7 @@
     {
       "id": "q-football-kz",
       "name": "q-football-kz",
-      "programs_count": 11,
+      "programs_count": 13,
       "url": "channels/q-football-kz.json"
     },
     {
@@ -9359,7 +9497,7 @@
     {
       "id": "q-sport-ext",
       "name": "q-sport-ext",
-      "programs_count": 10,
+      "programs_count": 12,
       "url": "channels/q-sport-ext.json"
     },
     {
@@ -9371,7 +9509,7 @@
     {
       "id": "qadam-kz",
       "name": "qadam-kz",
-      "programs_count": 13,
+      "programs_count": 14,
       "url": "channels/qadam-kz.json"
     },
     {
@@ -9389,7 +9527,7 @@
     {
       "id": "qsport-kg",
       "name": "qsport-kg",
-      "programs_count": 10,
+      "programs_count": 13,
       "url": "channels/qsport-kg.json"
     },
     {
@@ -9575,7 +9713,7 @@
     {
       "id": "razvlekatv-kz",
       "name": "razvlekatv-kz",
-      "programs_count": 20,
+      "programs_count": 22,
       "url": "channels/razvlekatv-kz.json"
     },
     {
@@ -9593,7 +9731,7 @@
     {
       "id": "real-madrid-tv",
       "name": "real-madrid-tv",
-      "programs_count": 4,
+      "programs_count": 9,
       "url": "channels/real-madrid-tv.json"
     },
     {
@@ -9653,7 +9791,7 @@
     {
       "id": "reportior-73",
       "name": "reportior-73",
-      "programs_count": 13,
+      "programs_count": 14,
       "url": "channels/reportior-73.json"
     },
     {
@@ -9993,6 +10131,12 @@
       "url": "channels/rzhd-tv.json"
     },
     {
+      "id": "s-sport-2-tr",
+      "name": "s-sport-2-tr",
+      "programs_count": 13,
+      "url": "channels/s-sport-2-tr.json"
+    },
+    {
       "id": "saga-tv",
       "name": "saga-tv",
       "programs_count": 22,
@@ -10133,7 +10277,7 @@
     {
       "id": "semtelesig-kz",
       "name": "semtelesig-kz",
-      "programs_count": 18,
+      "programs_count": 22,
       "url": "channels/semtelesig-kz.json"
     },
     {
@@ -10153,6 +10297,12 @@
       "name": "serial-tviksel",
       "programs_count": 28,
       "url": "channels/serial-tviksel.json"
+    },
+    {
+      "id": "serialist",
+      "name": "serialist",
+      "programs_count": 8,
+      "url": "channels/serialist.json"
     },
     {
       "id": "setanta-kyrgyzstan",
@@ -10187,7 +10337,7 @@
     {
       "id": "setanta1-lt",
       "name": "setanta1-lt",
-      "programs_count": 10,
+      "programs_count": 8,
       "url": "channels/setanta1-lt.json"
     },
     {
@@ -10199,7 +10349,7 @@
     {
       "id": "setanta2-lt",
       "name": "setanta2-lt",
-      "programs_count": 8,
+      "programs_count": 10,
       "url": "channels/setanta2-lt.json"
     },
     {
@@ -10229,13 +10379,13 @@
     {
       "id": "shant-kids-hd",
       "name": "shant-kids-hd",
-      "programs_count": 14,
+      "programs_count": 15,
       "url": "channels/shant-kids-hd.json"
     },
     {
       "id": "shant-serial-hd",
       "name": "shant-serial-hd",
-      "programs_count": 11,
+      "programs_count": 12,
       "url": "channels/shant-serial-hd.json"
     },
     {
@@ -10271,7 +10421,7 @@
     {
       "id": "show-kz",
       "name": "show-kz",
-      "programs_count": 12,
+      "programs_count": 13,
       "url": "channels/show-kz.json"
     },
     {
@@ -10471,6 +10621,12 @@
       "name": "sky-high-comedy-hdr",
       "programs_count": 10,
       "url": "channels/sky-high-comedy-hdr.json"
+    },
+    {
+      "id": "sky-high-comics-4k-h",
+      "name": "sky-high-comics-4k-h",
+      "programs_count": 46,
+      "url": "channels/sky-high-comics-4k-h.json"
     },
     {
       "id": "sky-high-concert",
@@ -10899,6 +11055,12 @@
       "url": "channels/sky-high-west-s-4k.json"
     },
     {
+      "id": "sky-high-western-hdr",
+      "name": "sky-high-western-hdr",
+      "programs_count": 8,
+      "url": "channels/sky-high-western-hdr.json"
+    },
+    {
       "id": "sky-high-winter-hdr",
       "name": "sky-high-winter-hdr",
       "programs_count": 9,
@@ -10919,7 +11081,7 @@
     {
       "id": "sky-high-zippy-s-fhd",
       "name": "sky-high-zippy-s-fhd",
-      "programs_count": 3,
+      "programs_count": 27,
       "url": "channels/sky-high-zippy-s-fhd.json"
     },
     {
@@ -11201,13 +11363,13 @@
     {
       "id": "skycam-100500",
       "name": "skycam-100500",
-      "programs_count": 103,
+      "programs_count": 111,
       "url": "channels/skycam-100500.json"
     },
     {
       "id": "skycam-action",
       "name": "skycam-action",
-      "programs_count": 9,
+      "programs_count": 10,
       "url": "channels/skycam-action.json"
     },
     {
@@ -11219,7 +11381,7 @@
     {
       "id": "skycam-goblin",
       "name": "skycam-goblin",
-      "programs_count": 9,
+      "programs_count": 10,
       "url": "channels/skycam-goblin.json"
     },
     {
@@ -11243,19 +11405,19 @@
     {
       "id": "skycam-simpsony",
       "name": "skycam-simpsony",
-      "programs_count": 42,
+      "programs_count": 45,
       "url": "channels/skycam-simpsony.json"
     },
     {
       "id": "skycam-sled",
       "name": "skycam-sled",
-      "programs_count": 26,
+      "programs_count": 28,
       "url": "channels/skycam-sled.json"
     },
     {
       "id": "skycam-victory",
       "name": "skycam-victory",
-      "programs_count": 8,
+      "programs_count": 9,
       "url": "channels/skycam-victory.json"
     },
     {
@@ -11531,7 +11693,7 @@
     {
       "id": "sportivny",
       "name": "sportivny",
-      "programs_count": 8,
+      "programs_count": 9,
       "url": "channels/sportivny.json"
     },
     {
@@ -11579,7 +11741,7 @@
     {
       "id": "tv3",
       "name": "ТВ-3",
-      "programs_count": 295,
+      "programs_count": 308,
       "url": "channels/tv3.json"
     },
     {
@@ -11793,10 +11955,28 @@
       "url": "channels/syn-sport-1-is.json"
     },
     {
+      "id": "syn-sport-2-is",
+      "name": "syn-sport-2-is",
+      "programs_count": 4,
+      "url": "channels/syn-sport-2-is.json"
+    },
+    {
+      "id": "syn-sport-3-is",
+      "name": "syn-sport-3-is",
+      "programs_count": 1,
+      "url": "channels/syn-sport-3-is.json"
+    },
+    {
       "id": "syn-sport-4-is",
       "name": "syn-sport-4-is",
       "programs_count": 6,
       "url": "channels/syn-sport-4-is.json"
+    },
+    {
+      "id": "tabii-spor-tr",
+      "name": "tabii-spor-tr",
+      "programs_count": 9,
+      "url": "channels/tabii-spor-tr.json"
     },
     {
       "id": "tagil-tv-24",
@@ -12467,7 +12647,7 @@
     {
       "id": "teledeporte-es",
       "name": "teledeporte-es",
-      "programs_count": 1,
+      "programs_count": 26,
       "url": "channels/teledeporte-es.json"
     },
     {
@@ -12623,7 +12803,7 @@
     {
       "id": "tnt",
       "name": "ТНТ",
-      "programs_count": 356,
+      "programs_count": 382,
       "url": "channels/tnt.json"
     },
     {
@@ -12653,7 +12833,7 @@
     {
       "id": "tolpartv",
       "name": "tolpartv",
-      "programs_count": 20,
+      "programs_count": 21,
       "url": "channels/tolpartv.json"
     },
     {
@@ -12803,7 +12983,7 @@
     {
       "id": "trt-3-hd",
       "name": "trt-3-hd",
-      "programs_count": 11,
+      "programs_count": 12,
       "url": "channels/trt-3-hd.json"
     },
     {
@@ -12881,7 +13061,7 @@
     {
       "id": "tv1-kg-hd",
       "name": "tv1-kg-hd",
-      "programs_count": 8,
+      "programs_count": 10,
       "url": "channels/tv1-kg-hd.json"
     },
     {
@@ -12929,7 +13109,7 @@
     {
       "id": "tv15-kg",
       "name": "tv15-kg",
-      "programs_count": 8,
+      "programs_count": 9,
       "url": "channels/tv15-kg.json"
     },
     {
@@ -13173,6 +13353,12 @@
       "url": "channels/tvoje-kino-xit.json"
     },
     {
+      "id": "tvoyo-tv-hd",
+      "name": "tvoyo-tv-hd",
+      "programs_count": 12,
+      "url": "channels/tvoyo-tv-hd.json"
+    },
+    {
       "id": "tvoyo-tv-kz",
       "name": "tvoyo-tv-kz",
       "programs_count": 19,
@@ -13397,7 +13583,7 @@
     {
       "id": "tvplay-daneliya",
       "name": "tvplay-daneliya",
-      "programs_count": 3,
+      "programs_count": 13,
       "url": "channels/tvplay-daneliya.json"
     },
     {
@@ -13419,16 +13605,46 @@
       "url": "channels/tvplay-elenrebiata.json"
     },
     {
+      "id": "tvplay-eralash",
+      "name": "tvplay-eralash",
+      "programs_count": 113,
+      "url": "channels/tvplay-eralash.json"
+    },
+    {
+      "id": "tvplay-fantastikahd",
+      "name": "tvplay-fantastikahd",
+      "programs_count": 9,
+      "url": "channels/tvplay-fantastikahd.json"
+    },
+    {
       "id": "tvplay-fitil",
       "name": "tvplay-fitil",
       "programs_count": 360,
       "url": "channels/tvplay-fitil.json"
     },
     {
+      "id": "tvplay-football-hd",
+      "name": "tvplay-football-hd",
+      "programs_count": 8,
+      "url": "channels/tvplay-football-hd.json"
+    },
+    {
       "id": "tvplay-gamezone",
       "name": "tvplay-gamezone",
       "programs_count": 7,
       "url": "channels/tvplay-gamezone.json"
+    },
+    {
+      "id": "tvplay-garrypotter",
+      "name": "tvplay-garrypotter",
+      "programs_count": 7,
+      "url": "channels/tvplay-garrypotter.json"
+    },
+    {
+      "id": "tvplay-gayday",
+      "name": "tvplay-gayday",
+      "programs_count": 13,
+      "url": "channels/tvplay-gayday.json"
     },
     {
       "id": "tvplay-geroivmaskax",
@@ -13473,6 +13689,12 @@
       "url": "channels/tvplay-ladybag.json"
     },
     {
+      "id": "tvplay-lihie90ekino",
+      "name": "tvplay-lihie90ekino",
+      "programs_count": 9,
+      "url": "channels/tvplay-lihie90ekino.json"
+    },
+    {
       "id": "tvplay-lihie90eseria",
       "name": "tvplay-lihie90eseria",
       "programs_count": 20,
@@ -13487,7 +13709,7 @@
     {
       "id": "tvplay-mify",
       "name": "tvplay-mify",
-      "programs_count": 1,
+      "programs_count": 8,
       "url": "channels/tvplay-mify.json"
     },
     {
@@ -13517,7 +13739,7 @@
     {
       "id": "tvplay-parodies",
       "name": "tvplay-parodies",
-      "programs_count": 1,
+      "programs_count": 11,
       "url": "channels/tvplay-parodies.json"
     },
     {
@@ -13571,7 +13793,7 @@
     {
       "id": "tvplay-vspysh",
       "name": "tvplay-vspysh",
-      "programs_count": 2,
+      "programs_count": 47,
       "url": "channels/tvplay-vspysh.json"
     },
     {
@@ -14429,7 +14651,7 @@
     {
       "id": "vf-koncerty",
       "name": "vf-koncerty",
-      "programs_count": 4,
+      "programs_count": 11,
       "url": "channels/vf-koncerty.json"
     },
     {
@@ -14453,7 +14675,7 @@
     {
       "id": "vf-malysh",
       "name": "vf-malysh",
-      "programs_count": 147,
+      "programs_count": 146,
       "url": "channels/vf-malysh.json"
     },
     {
@@ -14615,7 +14837,7 @@
     {
       "id": "vf-strojka",
       "name": "vf-strojka",
-      "programs_count": 51,
+      "programs_count": 90,
       "url": "channels/vf-strojka.json"
     },
     {
@@ -14855,7 +15077,7 @@
     {
       "id": "voleybol",
       "name": "voleybol",
-      "programs_count": 13,
+      "programs_count": 12,
       "url": "channels/voleybol.json"
     },
     {
@@ -15011,7 +15233,7 @@
     {
       "id": "xokkejny",
       "name": "xokkejny",
-      "programs_count": 11,
+      "programs_count": 13,
       "url": "channels/xokkejny.json"
     },
     {
@@ -15019,6 +15241,12 @@
       "name": "xxl-xxx",
       "programs_count": 17,
       "url": "channels/xxl-xxx.json"
+    },
+    {
+      "id": "yaban-tr",
+      "name": "yaban-tr",
+      "programs_count": 16,
+      "url": "channels/yaban-tr.json"
     },
     {
       "id": "yamal-region",
@@ -15259,6 +15487,12 @@
       "name": "z-family",
       "programs_count": 12,
       "url": "channels/z-family.json"
+    },
+    {
+      "id": "z-fantastic",
+      "name": "z-fantastic",
+      "programs_count": 12,
+      "url": "channels/z-fantastic.json"
     },
     {
       "id": "z-fantasy",
@@ -15777,5 +16011,5 @@
       "url": "channels/redline.json"
     }
   ],
-  "total_channels": 2629
+  "total_channels": 2668
 }
