@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-06T14:58:03.243556Z",
+  "updated_at": "2026-12-06T22:14:28.411473Z",
   "date": "2026-12-06",
   "id": "box-sportcast-live8",
   "name": "box-sportcast-live8",
   "programs": [
     {
+      "title": "NBA. ЛА Клипперс – Миннесота Тимбервулвз",
+      "start": "03:00",
+      "end": "05:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Перерыв",
-      "start": "08:30",
-      "end": "03:00",
+      "start": "05:30",
+      "end": "07:30",
       "description": "",
       "genre": "",
       "source": "xmltv"
     }
   ],
-  "programs_count": 1
+  "programs_count": 2
 }

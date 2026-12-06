@@ -1,25 +1,17 @@
 {
-  "updated_at": "2026-12-06T14:58:03.243556Z",
+  "updated_at": "2026-12-06T22:14:28.411473Z",
   "date": "2026-12-06",
   "id": "play-sport-6-be",
   "name": "play-sport-6-be",
   "programs": [
     {
-      "title": "⋗ Ajax – FC Utrecht. Eredivisie",
-      "start": "16:25",
-      "end": "18:25",
-      "description": "",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
       "title": "⋗ Play Sports",
-      "start": "18:25",
+      "start": "00:00",
       "end": "00:00",
       "description": "",
       "genre": "",
       "source": "xmltv"
     }
   ],
-  "programs_count": 2
+  "programs_count": 1
 }

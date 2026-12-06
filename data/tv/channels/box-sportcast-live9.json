@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-05T14:59:11.795067Z",
-  "date": "2026-12-05",
+  "updated_at": "2026-12-06T22:14:28.411473Z",
+  "date": "2026-12-06",
   "id": "box-sportcast-live9",
   "name": "box-sportcast-live9",
   "programs": [
     {
+      "title": "NBA. ЛА Лейкерс – Оклахома-Сити Тандер",
+      "start": "03:00",
+      "end": "05:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Перерыв",
-      "start": "07:15",
-      "end": "08:15",
+      "start": "05:30",
+      "end": "07:30",
       "description": "",
       "genre": "",
       "source": "xmltv"
     }
   ],
-  "programs_count": 1
+  "programs_count": 2
 }

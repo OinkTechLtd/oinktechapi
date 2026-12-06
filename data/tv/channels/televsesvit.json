@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:58:03.243556Z",
+  "updated_at": "2026-12-06T22:14:28.411473Z",
   "date": "2026-12-06",
   "id": "televsesvit",
   "name": "televsesvit",
@@ -11,15 +11,7 @@
       "description": "",
       "genre": "",
       "source": "xmltv"
-    },
-    {
-      "title": "Перерва в мовленні",
-      "start": "19:00",
-      "end": "21:00",
-      "description": "",
-      "genre": "",
-      "source": "xmltv"
     }
   ],
-  "programs_count": 2
+  "programs_count": 1
 }
