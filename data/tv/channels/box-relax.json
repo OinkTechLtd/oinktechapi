@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "box-relax",
   "name": "box-relax",
   "programs": [
@@ -27,7 +27,47 @@
       "description": "",
       "genre": "",
       "source": "xmltv"
+    },
+    {
+      "title": "Relax – Music",
+      "start": "09:00",
+      "end": "12:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Relax – Music",
+      "start": "12:00",
+      "end": "15:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Relax – Music",
+      "start": "15:00",
+      "end": "18:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Relax – Music",
+      "start": "18:00",
+      "end": "21:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Relax – Music",
+      "start": "21:00",
+      "end": "00:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
     }
   ],
-  "programs_count": 3
+  "programs_count": 8
 }

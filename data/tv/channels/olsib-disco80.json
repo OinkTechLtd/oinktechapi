@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "olsib-disco80",
   "name": "olsib-disco80",
   "programs": [
@@ -19,7 +19,71 @@
       "description": "",
       "genre": "",
       "source": "xmltv"
+    },
+    {
+      "title": "Дискотека 80-х 2018 год",
+      "start": "08:51",
+      "end": "12:26",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Топ RU 80х",
+      "start": "09:14",
+      "end": "10:58",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Топ Word 80х",
+      "start": "10:58",
+      "end": "11:51",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Авторадио 2002",
+      "start": "11:51",
+      "end": "13:25",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Авторадио 25 лет",
+      "start": "13:25",
+      "end": "17:02",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Дискотека 80-х 2012 год",
+      "start": "17:02",
+      "end": "20:48",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Дискотека 80-х 2013 год",
+      "start": "20:48",
+      "end": "22:53",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Дискотека 80-х 2014 год",
+      "start": "22:53",
+      "end": "02:51",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
     }
   ],
-  "programs_count": 2
+  "programs_count": 10
 }

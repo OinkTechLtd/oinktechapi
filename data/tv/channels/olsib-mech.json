@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05T14:59:11.795067Z",
-  "date": "2026-12-05",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "olsib-mech",
   "name": "olsib-mech",
   "programs": [
     {
       "title": "Меч",
-      "start": "21:51",
-      "end": "08:49",
+      "start": "08:49",
+      "end": "19:46",
       "description": "",
       "genre": "",
       "source": "xmltv"

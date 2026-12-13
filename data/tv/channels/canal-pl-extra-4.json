@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "canal-pl-extra-4",
   "name": "canal-pl-extra-4",
   "programs": [
     {
       "title": "Przerwa w programie",
       "start": "00:00",
-      "end": "22:55",
+      "end": "00:00",
       "description": "",
       "genre": "",
       "source": "xmltv"

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "bein-sports-max-10-f",
   "name": "bein-sports-max-10-f",
   "programs": [
@@ -19,7 +19,39 @@
       "description": "",
       "genre": "",
       "source": "xmltv"
+    },
+    {
+      "title": "beIN SPORTS, le plus grand des spectacles",
+      "start": "11:00",
+      "end": "15:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "beIN SPORTS, le plus grand des spectacles",
+      "start": "15:00",
+      "end": "19:15",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "beIN SPORTS, le plus grand des spectacles",
+      "start": "19:15",
+      "end": "22:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "beIN SPORTS, le plus grand des spectacles",
+      "start": "22:30",
+      "end": "03:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
     }
   ],
-  "programs_count": 2
+  "programs_count": 6
 }

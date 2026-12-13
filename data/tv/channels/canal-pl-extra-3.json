@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "canal-pl-extra-3",
   "name": "canal-pl-extra-3",
   "programs": [
@@ -11,7 +11,23 @@
       "description": "",
       "genre": "",
       "source": "xmltv"
+    },
+    {
+      "title": "Brighton & Hove Albion – Everton FC",
+      "start": "16:55",
+      "end": "19:15",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Przerwa w programie",
+      "start": "19:15",
+      "end": "00:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
     }
   ],
-  "programs_count": 1
+  "programs_count": 3
 }

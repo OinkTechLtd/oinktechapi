@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "stars-tv",
   "name": "stars-tv",
   "programs": [
@@ -19,7 +19,23 @@
       "description": "Zestawienie największych polskich przebojów. Zaprezentowane zostaną zarówno hity sprzed lat, jak te i współczesne. program muzyczny",
       "genre": "",
       "source": "xmltv"
+    },
+    {
+      "title": "Best Hits",
+      "start": "09:00",
+      "end": "11:00",
+      "description": "Zestawienie największych hitów muzycznych, które niezmiennie cieszą się dużą popularnością w Polsce i na świecie. program muzyczny",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Top wszech czasów edycja 2025 według widzów",
+      "start": "11:00",
+      "end": "02:00",
+      "description": "Zbiór najlepszych utworów w historii muzyki popularnej. program muzyczny",
+      "genre": "",
+      "source": "xmltv"
     }
   ],
-  "programs_count": 2
+  "programs_count": 4
 }

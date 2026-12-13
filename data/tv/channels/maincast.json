@@ -1,17 +1,33 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "maincast",
   "name": "maincast",
   "programs": [
     {
+      "title": "⋗ CS2. PGL Major Singapore 2026",
+      "start": "09:00",
+      "end": "19:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "⋗ Dota 2. DreamLeague Season 30",
+      "start": "19:00",
+      "end": "22:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "CS2. PGL Major Singapore 2026",
-      "start": "00:30",
-      "end": "02:30",
+      "start": "22:00",
+      "end": "00:00",
       "description": "",
       "genre": "",
       "source": "xmltv"
     }
   ],
-  "programs_count": 1
+  "programs_count": 3
 }

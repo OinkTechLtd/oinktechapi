@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "olsib-prostranstvo",
   "name": "olsib-prostranstvo",
   "programs": [
@@ -11,7 +11,23 @@
       "description": "",
       "genre": "",
       "source": "xmltv"
+    },
+    {
+      "title": "т/с Пространство. 2 с-н",
+      "start": "06:47",
+      "end": "16:16",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "т/с Пространство. 3 с-н",
+      "start": "16:16",
+      "end": "01:39",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
     }
   ],
-  "programs_count": 1
+  "programs_count": 3
 }

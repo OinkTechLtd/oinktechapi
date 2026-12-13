@@ -1,25 +1,33 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "box-sportcast-live5",
   "name": "box-sportcast-live5",
   "programs": [
     {
-      "title": "Футбол. Ванкувер – Сан-Хосе",
-      "start": "02:30",
-      "end": "04:50",
+      "title": "NBA. ЛА Клипперс – Сан-Антонио Спёрс",
+      "start": "03:00",
+      "end": "05:30",
       "description": "",
       "genre": "",
       "source": "xmltv"
     },
     {
       "title": "Перерыв",
-      "start": "04:50",
-      "end": "06:50",
+      "start": "05:30",
+      "end": "03:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Перерыв",
+      "start": "08:02",
+      "end": "03:00",
       "description": "",
       "genre": "",
       "source": "xmltv"
     }
   ],
-  "programs_count": 2
+  "programs_count": 3
 }

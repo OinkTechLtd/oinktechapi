@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "olsib-fantasm",
   "name": "olsib-fantasm",
   "programs": [
@@ -11,7 +11,15 @@
       "description": "",
       "genre": "",
       "source": "xmltv"
+    },
+    {
+      "title": "т/с 13 клиническая (сериал 2022-2024)",
+      "start": "12:29",
+      "end": "00:02",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
     }
   ],
-  "programs_count": 1
+  "programs_count": 2
 }

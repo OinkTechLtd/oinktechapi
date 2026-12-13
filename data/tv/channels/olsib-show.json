@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "olsib-show",
   "name": "olsib-show",
   "programs": [
@@ -11,7 +11,15 @@
       "description": "",
       "genre": "",
       "source": "xmltv"
+    },
+    {
+      "title": "Камеди клаб. 20 с-н",
+      "start": "20:08",
+      "end": "04:59",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
     }
   ],
-  "programs_count": 1
+  "programs_count": 2
 }

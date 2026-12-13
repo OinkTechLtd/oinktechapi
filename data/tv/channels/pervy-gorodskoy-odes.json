@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-07T05:26:32.906536Z",
-  "date": "2026-12-07",
+  "updated_at": "2026-12-13T20:42:07.955067Z",
+  "date": "2026-12-13",
   "id": "pervy-gorodskoy-odes",
   "name": "pervy-gorodskoy-odes",
   "programs": [
     {
       "title": "Нічний ефір",
       "start": "03:25",
-      "end": "05:25",
+      "end": "07:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Війна. Марафон на Першому. Повтор за тиждень",
+      "start": "07:00",
+      "end": "19:00",
       "description": "",
       "genre": "",
       "source": "xmltv"
@@ -19,7 +27,15 @@
       "description": "",
       "genre": "",
       "source": "xmltv"
+    },
+    {
+      "title": "Війна. Марафон на Першому. Повтор за тиждень",
+      "start": "19:00",
+      "end": "03:25",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
     }
   ],
-  "programs_count": 2
+  "programs_count": 4
 }
