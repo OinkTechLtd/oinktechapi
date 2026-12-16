@@ -5,227 +5,227 @@
   "longitude": 55.9721,
   "timezone": "Asia/Yekaterinburg",
   "current": {
-    "temperature": -13.6,
-    "feels_like": -18.1,
-    "humidity": 78,
+    "temperature": -10.9,
+    "feels_like": -16.0,
+    "humidity": 67,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1040.0,
-    "wind_speed_ms": 1.6,
-    "wind_direction_deg": 153,
-    "wind_direction_text": "ЮЮВ",
-    "weather_code": 1,
-    "description": "Преимущественно ясно"
+    "pressure_hpa": 1039.0,
+    "wind_speed_ms": 2.6,
+    "wind_direction_deg": 169,
+    "wind_direction_text": "Ю",
+    "weather_code": 3,
+    "description": "Пасмурно"
   },
   "hourly": [
     {
-      "time": "2026-12-15T00:00",
-      "temp": -13.9,
-      "precip_prob": 0,
-      "weather_code": 2
-    },
-    {
-      "time": "2026-12-15T01:00",
-      "temp": -14.0,
-      "precip_prob": 0,
-      "weather_code": 2
-    },
-    {
-      "time": "2026-12-15T02:00",
-      "temp": -14.6,
-      "precip_prob": 0,
-      "weather_code": 2
-    },
-    {
-      "time": "2026-12-15T03:00",
-      "temp": -14.7,
+      "time": "2026-12-16T00:00",
+      "temp": -10.2,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
-      "time": "2026-12-15T04:00",
-      "temp": -14.4,
+      "time": "2026-12-16T01:00",
+      "temp": -10.3,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T02:00",
+      "temp": -10.6,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T03:00",
+      "temp": -10.5,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T04:00",
+      "temp": -10.7,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T05:00",
+      "temp": -10.8,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
-      "time": "2026-12-15T05:00",
-      "temp": -13.5,
+      "time": "2026-12-16T06:00",
+      "temp": -10.9,
       "precip_prob": 0,
-      "weather_code": 2
+      "weather_code": 3
     },
     {
-      "time": "2026-12-15T06:00",
-      "temp": -13.5,
-      "precip_prob": 0,
-      "weather_code": 1
-    },
-    {
-      "time": "2026-12-15T07:00",
-      "temp": -13.5,
-      "precip_prob": 0,
-      "weather_code": 1
-    },
-    {
-      "time": "2026-12-15T08:00",
-      "temp": -13.7,
-      "precip_prob": 0,
-      "weather_code": 1
-    },
-    {
-      "time": "2026-12-15T09:00",
-      "temp": -13.7,
-      "precip_prob": 0,
-      "weather_code": 1
-    },
-    {
-      "time": "2026-12-15T10:00",
-      "temp": -13.6,
-      "precip_prob": 0,
-      "weather_code": 1
-    },
-    {
-      "time": "2026-12-15T11:00",
-      "temp": -12.8,
-      "precip_prob": 0,
-      "weather_code": 2
-    },
-    {
-      "time": "2026-12-15T12:00",
-      "temp": -11.7,
-      "precip_prob": 0,
-      "weather_code": 2
-    },
-    {
-      "time": "2026-12-15T13:00",
+      "time": "2026-12-16T07:00",
       "temp": -11.0,
       "precip_prob": 0,
-      "weather_code": 2
+      "weather_code": 3
     },
     {
-      "time": "2026-12-15T14:00",
+      "time": "2026-12-16T08:00",
+      "temp": -11.1,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T09:00",
+      "temp": -11.0,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T10:00",
+      "temp": -10.8,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T11:00",
       "temp": -10.2,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
-      "time": "2026-12-15T15:00",
-      "temp": -9.7,
-      "precip_prob": 0,
-      "weather_code": 1
-    },
-    {
-      "time": "2026-12-15T16:00",
-      "temp": -9.6,
-      "precip_prob": 0,
-      "weather_code": 1
-    },
-    {
-      "time": "2026-12-15T17:00",
-      "temp": -10.0,
-      "precip_prob": 0,
-      "weather_code": 2
-    },
-    {
-      "time": "2026-12-15T18:00",
-      "temp": -10.2,
+      "time": "2026-12-16T12:00",
+      "temp": -9.4,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
-      "time": "2026-12-15T19:00",
-      "temp": -10.2,
+      "time": "2026-12-16T13:00",
+      "temp": -8.5,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
-      "time": "2026-12-15T20:00",
-      "temp": -10.2,
+      "time": "2026-12-16T14:00",
+      "temp": -7.8,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
-      "time": "2026-12-15T21:00",
-      "temp": -10.2,
+      "time": "2026-12-16T15:00",
+      "temp": -7.5,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
-      "time": "2026-12-15T22:00",
-      "temp": -10.4,
+      "time": "2026-12-16T16:00",
+      "temp": -7.3,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
-      "time": "2026-12-15T23:00",
-      "temp": -10.5,
+      "time": "2026-12-16T17:00",
+      "temp": -7.8,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T18:00",
+      "temp": -7.9,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T19:00",
+      "temp": -8.1,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T20:00",
+      "temp": -8.3,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T21:00",
+      "temp": -8.5,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T22:00",
+      "temp": -8.5,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-16T23:00",
+      "temp": -8.6,
       "precip_prob": 0,
       "weather_code": 3
     }
   ],
   "forecast_7d": [
     {
-      "date": "2026-12-15",
-      "temp_max": -9.6,
-      "temp_min": -14.7,
-      "precipitation_mm": 0.0,
-      "wind_max_ms": 2.8,
-      "weather_code": 3,
-      "description": "Пасмурно"
-    },
-    {
       "date": "2026-12-16",
-      "temp_max": -7.2,
-      "temp_min": -11.4,
+      "temp_max": -7.3,
+      "temp_min": -11.1,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 4.4,
+      "wind_max_ms": 4.6,
       "weather_code": 3,
       "description": "Пасмурно"
     },
     {
       "date": "2026-12-17",
-      "temp_max": -8.1,
-      "temp_min": -10.5,
-      "precipitation_mm": 0.6,
+      "temp_max": -8.7,
+      "temp_min": -11.8,
+      "precipitation_mm": 1.2,
       "wind_max_ms": 4.6,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
     {
       "date": "2026-12-18",
-      "temp_max": -5.2,
-      "temp_min": -10.7,
-      "precipitation_mm": 2.2,
-      "wind_max_ms": 5.7,
+      "temp_max": -8.0,
+      "temp_min": -12.6,
+      "precipitation_mm": 1.9,
+      "wind_max_ms": 6.3,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
     {
       "date": "2026-12-19",
-      "temp_max": -0.3,
-      "temp_min": -8.5,
-      "precipitation_mm": 4.5,
-      "wind_max_ms": 5.6,
+      "temp_max": -4.2,
+      "temp_min": -9.6,
+      "precipitation_mm": 8.1,
+      "wind_max_ms": 4.5,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
     {
       "date": "2026-12-20",
-      "temp_max": -8.5,
-      "temp_min": -18.8,
+      "temp_max": -9.6,
+      "temp_min": -23.3,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 2.8,
-      "weather_code": 71,
-      "description": "Небольшой снег"
+      "wind_max_ms": 3.4,
+      "weather_code": 3,
+      "description": "Пасмурно"
     },
     {
       "date": "2026-12-21",
-      "temp_max": -0.7,
-      "temp_min": -20.8,
+      "temp_max": -20.9,
+      "temp_min": -25.5,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 5.0,
+      "wind_max_ms": 1.4,
       "weather_code": 3,
       "description": "Пасмурно"
+    },
+    {
+      "date": "2026-12-22",
+      "temp_max": -12.2,
+      "temp_min": -22.5,
+      "precipitation_mm": 0.6,
+      "wind_max_ms": 5.3,
+      "weather_code": 71,
+      "description": "Небольшой снег"
     }
   ],
-  "fetched_at": "2026-12-15T05:04:49.878547+00:00"
+  "fetched_at": "2026-12-16T01:10:09.373167+00:00"
 }
