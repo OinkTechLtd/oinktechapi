@@ -5,14 +5,14 @@
   "longitude": 30.3609,
   "timezone": "Europe/Moscow",
   "current": {
-    "temperature": 2.5,
-    "feels_like": -1.8,
-    "humidity": 87,
+    "temperature": 2.2,
+    "feels_like": -1.6,
+    "humidity": 88,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1016.0,
-    "wind_speed_ms": 4.2,
-    "wind_direction_deg": 279,
-    "wind_direction_text": "З",
+    "pressure_hpa": 1018.0,
+    "wind_speed_ms": 3.2,
+    "wind_direction_deg": 249,
+    "wind_direction_text": "ЗЮЗ",
     "weather_code": 3,
     "description": "Пасмурно"
   },
@@ -121,7 +121,7 @@
     },
     {
       "time": "2026-12-18T17:00",
-      "temp": 2.5,
+      "temp": 2.4,
       "precip_prob": 0,
       "weather_code": 3
     },
@@ -175,17 +175,17 @@
     {
       "date": "2026-12-19",
       "temp_max": 2.2,
-      "temp_min": 0.8,
-      "precipitation_mm": 1.5,
-      "wind_max_ms": 5.8,
+      "temp_min": 0.6,
+      "precipitation_mm": 1.8,
+      "wind_max_ms": 6.1,
       "weather_code": 53,
       "description": "Морось"
     },
     {
       "date": "2026-12-20",
       "temp_max": 2.5,
-      "temp_min": 1.2,
-      "precipitation_mm": 2.6,
+      "temp_min": 1.0,
+      "precipitation_mm": 2.2,
       "wind_max_ms": 5.2,
       "weather_code": 51,
       "description": "Лёгкая морось"
@@ -193,8 +193,8 @@
     {
       "date": "2026-12-21",
       "temp_max": 3.9,
-      "temp_min": 1.0,
-      "precipitation_mm": 2.5,
+      "temp_min": 1.2,
+      "precipitation_mm": 2.7,
       "wind_max_ms": 4.5,
       "weather_code": 53,
       "description": "Морось"
@@ -227,5 +227,5 @@
       "description": "Лёгкая морось"
     }
   ],
-  "fetched_at": "2026-12-18T13:51:53.045252+00:00"
+  "fetched_at": "2026-12-18T18:53:31.745603+00:00"
 }
