@@ -5,13 +5,13 @@
   "longitude": 82.9207,
   "timezone": "Asia/Novosibirsk",
   "current": {
-    "temperature": -17.5,
-    "feels_like": -23.3,
+    "temperature": -17.2,
+    "feels_like": -23.1,
     "humidity": 76,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1042.0,
-    "wind_speed_ms": 3.8,
-    "wind_direction_deg": 201,
+    "pressure_hpa": 1041.0,
+    "wind_speed_ms": 3.9,
+    "wind_direction_deg": 195,
     "wind_direction_text": "ЮЮЗ",
     "weather_code": 3,
     "description": "Пасмурно"
@@ -227,5 +227,5 @@
       "description": "Снег"
     }
   ],
-  "fetched_at": "2026-12-17T21:12:13.209916+00:00"
+  "fetched_at": "2026-12-18T00:37:14.524280+00:00"
 }

@@ -5,16 +5,16 @@
   "longitude": 92.8932,
   "timezone": "Asia/Krasnoyarsk",
   "current": {
-    "temperature": -11.1,
-    "feels_like": -16.2,
-    "humidity": 74,
-    "precipitation_mm": 0.03,
-    "pressure_hpa": 1038.0,
-    "wind_speed_ms": 2.9,
-    "wind_direction_deg": 243,
+    "temperature": -10.4,
+    "feels_like": -15.2,
+    "humidity": 76,
+    "precipitation_mm": 0.0,
+    "pressure_hpa": 1036.0,
+    "wind_speed_ms": 2.5,
+    "wind_direction_deg": 245,
     "wind_direction_text": "ЗЮЗ",
-    "weather_code": 71,
-    "description": "Небольшой снег"
+    "weather_code": 3,
+    "description": "Пасмурно"
   },
   "hourly": [
     {
@@ -32,49 +32,49 @@
     {
       "time": "2026-12-18T02:00",
       "temp": -11.8,
-      "precip_prob": 3,
+      "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-18T03:00",
       "temp": -11.4,
-      "precip_prob": 8,
+      "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-18T04:00",
       "temp": -11.1,
-      "precip_prob": 14,
+      "precip_prob": 0,
       "weather_code": 71
     },
     {
       "time": "2026-12-18T05:00",
       "temp": -10.8,
-      "precip_prob": 25,
+      "precip_prob": 29,
       "weather_code": 71
     },
     {
       "time": "2026-12-18T06:00",
       "temp": -10.4,
-      "precip_prob": 38,
+      "precip_prob": 67,
       "weather_code": 71
     },
     {
       "time": "2026-12-18T07:00",
       "temp": -10.2,
-      "precip_prob": 43,
+      "precip_prob": 86,
       "weather_code": 3
     },
     {
       "time": "2026-12-18T08:00",
       "temp": -10.6,
-      "precip_prob": 32,
+      "precip_prob": 67,
       "weather_code": 3
     },
     {
       "time": "2026-12-18T09:00",
       "temp": -10.3,
-      "precip_prob": 14,
+      "precip_prob": 29,
       "weather_code": 3
     },
     {
@@ -227,5 +227,5 @@
       "description": "Пасмурно"
     }
   ],
-  "fetched_at": "2026-12-17T21:12:14.071241+00:00"
+  "fetched_at": "2026-12-18T00:37:15.397459+00:00"
 }
