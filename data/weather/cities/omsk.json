@@ -5,13 +5,13 @@
   "longitude": 73.3242,
   "timezone": "Asia/Omsk",
   "current": {
-    "temperature": -12.7,
-    "feels_like": -18.8,
-    "humidity": 66,
+    "temperature": -11.3,
+    "feels_like": -17.4,
+    "humidity": 67,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1021.0,
-    "wind_speed_ms": 4.6,
-    "wind_direction_deg": 205,
+    "pressure_hpa": 1018.0,
+    "wind_speed_ms": 4.8,
+    "wind_direction_deg": 213,
     "wind_direction_text": "ЮЮЗ",
     "weather_code": 3,
     "description": "Пасмурно"
@@ -140,25 +140,25 @@
     {
       "time": "2026-12-19T20:00",
       "temp": -9.7,
-      "precip_prob": 1,
+      "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-19T21:00",
       "temp": -9.6,
-      "precip_prob": 4,
+      "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-19T22:00",
       "temp": -9.5,
-      "precip_prob": 9,
+      "precip_prob": 8,
       "weather_code": 71
     },
     {
       "time": "2026-12-19T23:00",
       "temp": -9.4,
-      "precip_prob": 15,
+      "precip_prob": 20,
       "weather_code": 71
     }
   ],
@@ -177,7 +177,7 @@
       "temp_max": -8.8,
       "temp_min": -11.4,
       "precipitation_mm": 1.8,
-      "wind_max_ms": 3.1,
+      "wind_max_ms": 3.3,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
@@ -186,7 +186,7 @@
       "temp_max": -9.8,
       "temp_min": -26.1,
       "precipitation_mm": 0.7,
-      "wind_max_ms": 4.8,
+      "wind_max_ms": 4.9,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
@@ -195,7 +195,7 @@
       "temp_max": -18.9,
       "temp_min": -28.6,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 4.7,
+      "wind_max_ms": 4.8,
       "weather_code": 3,
       "description": "Пасмурно"
     },
@@ -204,7 +204,7 @@
       "temp_max": -5.9,
       "temp_min": -18.8,
       "precipitation_mm": 4.2,
-      "wind_max_ms": 5.3,
+      "wind_max_ms": 5.5,
       "weather_code": 73,
       "description": "Снег"
     },
@@ -227,5 +227,5 @@
       "description": "Пасмурно"
     }
   ],
-  "fetched_at": "2026-12-18T22:47:01.901723+00:00"
+  "fetched_at": "2026-12-19T02:08:45.316382+00:00"
 }
