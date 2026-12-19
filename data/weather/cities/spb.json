@@ -5,14 +5,14 @@
   "longitude": 30.3609,
   "timezone": "Europe/Moscow",
   "current": {
-    "temperature": 1.2,
-    "feels_like": -3.5,
-    "humidity": 85,
+    "temperature": 0.8,
+    "feels_like": -4.9,
+    "humidity": 82,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1018.0,
-    "wind_speed_ms": 4.6,
-    "wind_direction_deg": 147,
-    "wind_direction_text": "ЮЮВ",
+    "pressure_hpa": 1014.0,
+    "wind_speed_ms": 6.1,
+    "wind_direction_deg": 131,
+    "wind_direction_text": "ЮВ",
     "weather_code": 3,
     "description": "Пасмурно"
   },
@@ -91,7 +91,7 @@
     },
     {
       "time": "2026-12-19T12:00",
-      "temp": 1.2,
+      "temp": 1.1,
       "precip_prob": 0,
       "weather_code": 3
     },
@@ -103,61 +103,61 @@
     },
     {
       "time": "2026-12-19T14:00",
-      "temp": 1.1,
+      "temp": 1.0,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-19T15:00",
-      "temp": 1.1,
+      "temp": 1.0,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-19T16:00",
-      "temp": 1.1,
-      "precip_prob": 4,
+      "temp": 0.9,
+      "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-19T17:00",
-      "temp": 1.0,
-      "precip_prob": 10,
+      "temp": 0.8,
+      "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-19T18:00",
-      "temp": 0.9,
-      "precip_prob": 22,
+      "temp": 0.7,
+      "precip_prob": 4,
       "weather_code": 3
     },
     {
       "time": "2026-12-19T19:00",
-      "temp": 0.7,
-      "precip_prob": 45,
+      "temp": 0.6,
+      "precip_prob": 32,
       "weather_code": 51
     },
     {
       "time": "2026-12-19T20:00",
-      "temp": 0.6,
-      "precip_prob": 73,
-      "weather_code": 51
-    },
-    {
-      "time": "2026-12-19T21:00",
-      "temp": 0.6,
-      "precip_prob": 94,
+      "temp": 0.5,
+      "precip_prob": 70,
       "weather_code": 53
     },
     {
-      "time": "2026-12-19T22:00",
-      "temp": 0.7,
-      "precip_prob": 100,
+      "time": "2026-12-19T21:00",
+      "temp": 0.5,
+      "precip_prob": 98,
       "weather_code": 51
     },
     {
+      "time": "2026-12-19T22:00",
+      "temp": 0.6,
+      "precip_prob": 100,
+      "weather_code": 53
+    },
+    {
       "time": "2026-12-19T23:00",
-      "temp": 0.8,
+      "temp": 0.7,
       "precip_prob": 100,
       "weather_code": 51
     }
@@ -166,27 +166,27 @@
     {
       "date": "2026-12-19",
       "temp_max": 2.3,
-      "temp_min": 0.5,
-      "precipitation_mm": 1.6,
-      "wind_max_ms": 6.1,
+      "temp_min": 0.4,
+      "precipitation_mm": 1.9,
+      "wind_max_ms": 6.4,
       "weather_code": 53,
       "description": "Морось"
     },
     {
       "date": "2026-12-20",
-      "temp_max": 2.4,
-      "temp_min": 1.0,
-      "precipitation_mm": 3.3,
-      "wind_max_ms": 5.1,
+      "temp_max": 2.3,
+      "temp_min": 0.8,
+      "precipitation_mm": 3.4,
+      "wind_max_ms": 5.5,
       "weather_code": 53,
       "description": "Морось"
     },
     {
       "date": "2026-12-21",
       "temp_max": 3.5,
-      "temp_min": 1.9,
-      "precipitation_mm": 3.6,
-      "wind_max_ms": 5.6,
+      "temp_min": 2.0,
+      "precipitation_mm": 4.3,
+      "wind_max_ms": 4.8,
       "weather_code": 61,
       "description": "Небольшой дождь"
     },
@@ -195,7 +195,7 @@
       "temp_max": 3.6,
       "temp_min": 1.5,
       "precipitation_mm": 0.9,
-      "wind_max_ms": 4.0,
+      "wind_max_ms": 3.7,
       "weather_code": 51,
       "description": "Лёгкая морось"
     },
@@ -227,5 +227,5 @@
       "description": "Лёгкая морось"
     }
   ],
-  "fetched_at": "2026-12-19T07:53:35.480149+00:00"
+  "fetched_at": "2026-12-19T14:09:25.450218+00:00"
 }
