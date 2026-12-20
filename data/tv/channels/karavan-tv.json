@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:11:20.331345Z",
+  "updated_at": "2026-12-20T20:58:42.253839Z",
   "date": "2026-12-20",
   "id": "karavan-tv",
   "name": "karavan-tv",
@@ -7,7 +7,7 @@
     {
       "title": "Телемагазин",
       "start": "00:00",
-      "end": "02:00",
+      "end": "08:00",
       "description": "",
       "genre": "",
       "source": "xmltv"

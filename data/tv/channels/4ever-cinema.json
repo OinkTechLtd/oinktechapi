@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:11:20.331345Z",
+  "updated_at": "2026-12-20T20:58:42.253839Z",
   "date": "2026-12-20",
   "id": "4ever-cinema",
   "name": "4ever-cinema",
@@ -87,7 +87,7 @@
     {
       "title": "х/ф Леон (1994)",
       "start": "22:49",
-      "end": "23:49",
+      "end": "01:00",
       "description": "",
       "genre": "",
       "source": "xmltv"

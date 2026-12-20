@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:11:20.331345Z",
+  "updated_at": "2026-12-20T20:58:42.253839Z",
   "date": "2026-12-20",
   "id": "360",
   "name": "360°",
@@ -29,14 +29,6 @@
       "source": "xmltv"
     },
     {
-      "title": "Intérieur sport",
-      "start": "00:31",
-      "end": "01:04",
-      "description": "Intérieur sport",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
       "title": "Подкаст. Что-то не так",
       "start": "00:35",
       "end": "01:30",
@@ -49,6 +41,14 @@
       "start": "00:55",
       "end": "01:40",
       "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Canal Rugby Club le débrief",
+      "start": "00:55",
+      "end": "01:13",
+      "description": "Canal Rugby Club le débrief",
       "genre": "",
       "source": "xmltv"
     },
@@ -69,10 +69,18 @@
       "source": "xmltv"
     },
     {
-      "title": "Terre de Trail",
-      "start": "01:04",
+      "title": "Тревел коте оганезова ┊ 24",
+      "start": "01:01",
+      "end": "01:41",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Trail GR20",
+      "start": "01:13",
       "end": "02:00",
-      "description": "Terre de Trail",
+      "description": "Trail GR20",
       "genre": "",
       "source": "xmltv"
     },
@@ -101,6 +109,14 @@
       "source": "xmltv"
     },
     {
+      "title": "Тревел коте оганезова ┊ 25",
+      "start": "01:41",
+      "end": "02:30",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Pasaki to skaļi",
       "start": "02:00",
       "end": "03:05",
@@ -117,10 +133,10 @@
       "source": "xmltv"
     },
     {
-      "title": "Club Week-end",
-      "start": "02:00",
+      "title": "Le JT",
+      "start": "02:15",
       "end": "03:00",
-      "description": "Club Week-end",
+      "description": "Le JT",
       "genre": "",
       "source": "xmltv"
     },
@@ -141,6 +157,14 @@
       "source": "xmltv"
     },
     {
+      "title": "Тревел коте оганезова ┊ 26",
+      "start": "02:30",
+      "end": "03:32",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Итоги недели",
       "start": "03:00",
       "end": "04:00",
@@ -149,10 +173,10 @@
       "source": "xmltv"
     },
     {
-      "title": "Golf: WTGL",
+      "title": "Zapsport 360",
       "start": "03:00",
-      "end": "04:46",
-      "description": "Los Angeles / Boston. WTGL. Saison régulière Golf : WTGL",
+      "end": "03:06",
+      "description": "Zapsport 360",
       "genre": "",
       "source": "xmltv"
     },
@@ -165,9 +189,17 @@
       "source": "xmltv"
     },
     {
+      "title": "Soir de padel",
+      "start": "03:06",
+      "end": "04:37",
+      "description": "Soir de padel",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Город с историей",
       "start": "03:10",
-      "end": "05:10",
+      "end": "07:15",
       "description": "",
       "genre": "",
       "source": "xmltv"
@@ -177,6 +209,14 @@
       "start": "03:30",
       "end": "04:00",
       "description": "Showcasing plays from the NHL. Hockey",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 27",
+      "start": "03:32",
+      "end": "05:13",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
       "genre": "",
       "source": "xmltv"
     },
@@ -223,16 +263,16 @@
     {
       "title": "Город с историей",
       "start": "04:30",
-      "end": "06:00",
+      "end": "05:00",
       "description": "",
       "genre": "",
       "source": "xmltv"
     },
     {
-      "title": "Générations Intérieur Sport",
-      "start": "04:46",
-      "end": "06:01",
-      "description": "Générations Intérieur Sport",
+      "title": "Sail GP: Racing on the Edge",
+      "start": "04:37",
+      "end": "05:04",
+      "description": "Sail GP : Racing on the Edge",
       "genre": "",
       "source": "xmltv"
     },
@@ -261,10 +301,26 @@
       "source": "xmltv"
     },
     {
+      "title": "Sail GP: Racing on the Edge",
+      "start": "05:04",
+      "end": "05:31",
+      "description": "Sail GP : Racing on the Edge",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Pasaki to skaļi",
       "start": "05:05",
       "end": "05:30",
       "description": "«Pasaki to skaļi» studijā satiksies draugi, kurus vieno viedas sarunas, savstarpēja sapratne, iedvesma un lielisks humors. Humoristam Jānim Skutelim paldies teiks viņa sens draugs mūziķis Arstarulsmirus. Šajā pasaulei tik traģiskajā laikā īpaši jānovērtē cilvēki līdzās, un ir svarīgi pateikt paldies",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 29",
+      "start": "05:13",
+      "end": "06:15",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
       "genre": "",
       "source": "xmltv"
     },
@@ -285,6 +341,14 @@
       "source": "xmltv"
     },
     {
+      "title": "Sail GP: Racing on the Edge",
+      "start": "05:31",
+      "end": "05:57",
+      "description": "Sail GP : Racing on the Edge",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Жанна Бадоева",
       "start": "05:36",
       "end": "06:20",
@@ -297,6 +361,14 @@
       "start": "05:55",
       "end": "06:00",
       "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Fin des programmes",
+      "start": "05:57",
+      "end": "09:00",
+      "description": "Fin des programmes",
       "genre": "",
       "source": "xmltv"
     },
@@ -325,14 +397,6 @@
       "source": "xmltv"
     },
     {
-      "title": "Fin des programmes",
-      "start": "06:00",
-      "end": "09:00",
-      "description": "Fin des programmes",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
       "title": "⋗ NHL Hockey. San Jose Sharks at Vancouver Canucks",
       "start": "06:00",
       "end": "09:00",
@@ -349,18 +413,18 @@
       "source": "xmltv"
     },
     {
-      "title": "Fin des programmes",
-      "start": "06:01",
-      "end": "08:00",
-      "description": "Fin des programmes",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
       "title": "д/с Город с историей",
       "start": "06:15",
       "end": "06:30",
       "description": "Краевед и урбанист Павел Гнилорыбов проведет вас по самым интересным уголкам Подмосковья. В каждом выпуске вы увидите уникальные исторические памятники, откроете для себя гастрономические изыски и узнаете об архитектурных достопримечательностях этих городов. Присоединяйтесь к нашему увлекательному п",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Тревел коте оганезова ┊ 28",
+      "start": "06:15",
+      "end": "08:17",
+      "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
       "genre": "",
       "source": "xmltv"
     },
@@ -421,6 +485,14 @@
       "source": "xmltv"
     },
     {
+      "title": "Сделано в России",
+      "start": "07:00",
+      "end": "07:30",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Хочу домой ┊ 10",
       "start": "07:01",
       "end": "07:46",
@@ -440,6 +512,14 @@
       "title": "Внимание! Еда!",
       "start": "07:10",
       "end": "07:40",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Дача 360",
+      "start": "07:15",
+      "end": "07:55",
       "description": "",
       "genre": "",
       "source": "xmltv"
@@ -477,6 +557,14 @@
       "source": "xmltv"
     },
     {
+      "title": "Индизайн",
+      "start": "07:30",
+      "end": "08:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Vilcienā cauri pasaulei",
       "start": "07:40",
       "end": "08:45",
@@ -497,6 +585,14 @@
       "start": "07:46",
       "end": "08:29",
       "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Вкусно 360",
+      "start": "07:55",
+      "end": "10:05",
+      "description": "",
       "genre": "",
       "source": "xmltv"
     },
@@ -525,10 +621,10 @@
       "source": "xmltv"
     },
     {
-      "title": "Le JT",
+      "title": "Вкусно 360",
       "start": "08:00",
-      "end": "10:00",
-      "description": "Le JT",
+      "end": "08:45",
+      "description": "",
       "genre": "",
       "source": "xmltv"
     },
@@ -545,6 +641,14 @@
       "start": "08:05",
       "end": "08:30",
       "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Хочу домой",
+      "start": "08:17",
+      "end": "09:31",
+      "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
       "genre": "",
       "source": "xmltv"
     },
@@ -589,6 +693,14 @@
       "source": "xmltv"
     },
     {
+      "title": "Внимание! Еда!",
+      "start": "08:45",
+      "end": "09:00",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Gandrīz ideālas vakariņas",
       "start": "08:55",
       "end": "09:55",
@@ -615,7 +727,7 @@
     {
       "title": "La matinale",
       "start": "09:00",
-      "end": "10:00",
+      "end": "09:45",
       "description": "La matinale",
       "genre": "",
       "source": "xmltv"
@@ -653,6 +765,14 @@
       "source": "xmltv"
     },
     {
+      "title": "La compile Zapsport 360",
+      "start": "09:45",
+      "end": "09:56",
+      "description": "La compile Zapsport 360",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Gandrīz ideālas vakariņas",
       "start": "09:55",
       "end": "11:00",
@@ -661,18 +781,18 @@
       "source": "xmltv"
     },
     {
-      "title": "Публицистическая программа",
-      "start": "10:00",
-      "end": "11:00",
-      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "title": "Golf: WTGL",
+      "start": "09:56",
+      "end": "11:42",
+      "description": "Los Angeles / Boston. WTGL. Saison régulière Golf : WTGL",
       "genre": "",
       "source": "xmltv"
     },
     {
-      "title": "Voile: Grand Prix d'Abu Dhabi",
+      "title": "Публицистическая программа",
       "start": "10:00",
-      "end": "10:53",
-      "description": "Grand Prix d'Abu Dhabi. Les temps forts. Sail GP Voile : Grand Prix d'Abu Dhabi",
+      "end": "11:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
       "genre": "",
       "source": "xmltv"
     },
@@ -717,14 +837,6 @@
       "source": "xmltv"
     },
     {
-      "title": "On Board F1",
-      "start": "10:53",
-      "end": "11:24",
-      "description": "Grand Prix d'Abu Dhabi On Board F1",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
       "title": "Dr. Sirmais",
       "start": "11:00",
       "end": "12:05",
@@ -737,14 +849,6 @@
       "start": "11:00",
       "end": "11:30",
       "description": "Ежедневная информационная программа, в которой представлены главные новости Подмосковья и Московской области. Мы освещаем свежие события и важные изменения в жизни региона, чтобы вы всегда были в курсе актуальных новостей и ключевых событий. Подключайтесь, чтобы не пропустить самое важное из жизни М",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Formula One, le mag",
-      "start": "11:24",
-      "end": "11:55",
-      "description": "Grand Prix d'Abu Dhabi Formula One, le mag",
       "genre": "",
       "source": "xmltv"
     },
@@ -765,18 +869,18 @@
       "source": "xmltv"
     },
     {
-      "title": "Подмосковный нейротур",
-      "start": "11:45",
-      "end": "12:00",
-      "description": "",
+      "title": "Rallye: WRC, Rallye Italie Sardaigne",
+      "start": "11:42",
+      "end": "12:34",
+      "description": "Rallye Italie Sardaigne. Review. Championnat du monde des rallyes Rallye : WRC, Rallye Italie Sardaigne",
       "genre": "",
       "source": "xmltv"
     },
     {
-      "title": "Grand Prix, tours d'honneur",
-      "start": "11:55",
-      "end": "13:41",
-      "description": "Grand Prix, tours d'honneur",
+      "title": "Подмосковный нейротур",
+      "start": "11:45",
+      "end": "12:00",
+      "description": "",
       "genre": "",
       "source": "xmltv"
     },
@@ -837,6 +941,14 @@
       "source": "xmltv"
     },
     {
+      "title": "Voile: Grand Prix d'Abu Dhabi",
+      "start": "12:34",
+      "end": "13:28",
+      "description": "Grand Prix d'Abu Dhabi. Les temps forts. Sail GP Voile : Grand Prix d'Abu Dhabi",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Публицистическая программа",
       "start": "13:00",
       "end": "13:30",
@@ -869,18 +981,18 @@
       "source": "xmltv"
     },
     {
-      "title": "Публицистическая программа",
-      "start": "13:30",
-      "end": "14:00",
-      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "title": "Générations Intérieur Sport",
+      "start": "13:28",
+      "end": "14:45",
+      "description": "Générations Intérieur Sport",
       "genre": "",
       "source": "xmltv"
     },
     {
-      "title": "Rallye: WRC, Rallye Italie Sardaigne",
-      "start": "13:41",
-      "end": "14:34",
-      "description": "Rallye Italie Sardaigne. Review. Championnat du monde des rallyes Rallye : WRC, Rallye Italie Sardaigne",
+      "title": "Публицистическая программа",
+      "start": "13:30",
+      "end": "14:00",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
       "genre": "",
       "source": "xmltv"
     },
@@ -929,14 +1041,6 @@
       "start": "14:30",
       "end": "15:00",
       "description": "",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "La compile Zapsport 360",
-      "start": "14:34",
-      "end": "14:45",
-      "description": "La compile Zapsport 360",
       "genre": "",
       "source": "xmltv"
     },
@@ -1005,10 +1109,18 @@
       "source": "xmltv"
     },
     {
-      "title": "It's on IV: Friday 13th",
+      "title": "Zapsport 360",
       "start": "15:30",
-      "end": "16:27",
-      "description": "It's on IV : Friday 13th",
+      "end": "15:33",
+      "description": "Zapsport 360",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Intérieur sport Evénement",
+      "start": "15:33",
+      "end": "16:54",
+      "description": "Intérieur sport Evénement",
       "genre": "",
       "source": "xmltv"
     },
@@ -1061,18 +1173,10 @@
       "source": "xmltv"
     },
     {
-      "title": "Passions extrêmes",
-      "start": "16:27",
-      "end": "16:55",
-      "description": "Wing Foil, les ailes de l'océan Passions extrêmes",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Bleu, un océan de solutions",
-      "start": "16:55",
-      "end": "18:00",
-      "description": "Fidji et Tonga Bleu, un océan de solutions",
+      "title": "Grand Prix, tours d'honneur",
+      "start": "16:54",
+      "end": "18:40",
+      "description": "Grand Prix, tours d'honneur",
       "genre": "",
       "source": "xmltv"
     },
@@ -1133,14 +1237,6 @@
       "source": "xmltv"
     },
     {
-      "title": "Sports Week-end",
-      "start": "18:00",
-      "end": "18:30",
-      "description": "Sports Week-end",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
       "title": "NHL Hockey. Montreal Canadiens at Minnesota Wild",
       "start": "18:00",
       "end": "20:00",
@@ -1181,18 +1277,18 @@
       "source": "xmltv"
     },
     {
-      "title": "Golf: WTGL",
-      "start": "18:30",
-      "end": "20:16",
-      "description": "Los Angeles / Boston. WTGL. Saison régulière Golf : WTGL",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
       "title": "Типичное Подмосковье",
       "start": "18:35",
       "end": "19:05",
       "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Lyon / Bobigny",
+      "start": "18:40",
+      "end": "20:41",
+      "description": "Rugby. Elite 1 féminine. 7e journée Lyon / Bobigny",
       "genre": "",
       "source": "xmltv"
     },
@@ -1293,14 +1389,6 @@
       "source": "xmltv"
     },
     {
-      "title": "Intérieur sport",
-      "start": "20:16",
-      "end": "20:43",
-      "description": "Intérieur sport",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
       "title": "Зима в Подмосковье",
       "start": "20:30",
       "end": "20:55",
@@ -1325,26 +1413,18 @@
       "source": "xmltv"
     },
     {
+      "title": "Le pacte des Louves (Bobigny Rugby)",
+      "start": "20:41",
+      "end": "21:10",
+      "description": "Le pacte des Louves (Bobigny Rugby)",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Хочу домой ┊ 20",
       "start": "20:42",
       "end": "21:29",
       "description": "Леня Пашковский прославился как автор видеоблога Хочу домой про путешествия, в которые вы не поедете",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Zapsport 360",
-      "start": "20:43",
-      "end": "20:47",
-      "description": "Zapsport 360",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Trail 360",
-      "start": "20:47",
-      "end": "22:04",
-      "description": "Trail 360",
       "genre": "",
       "source": "xmltv"
     },
@@ -1381,6 +1461,30 @@
       "source": "xmltv"
     },
     {
+      "title": "Les pranks de Nans",
+      "start": "21:10",
+      "end": "21:17",
+      "description": "Antoine Dupont et Anthony Jelonch Les pranks de Nans",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Les pranks de Nans",
+      "start": "21:17",
+      "end": "21:24",
+      "description": "Matthieu Jalibert Les pranks de Nans",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Les pranks de Nans",
+      "start": "21:24",
+      "end": "21:39",
+      "description": "Thierry Dusautoir Les pranks de Nans",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Шестое чувство",
       "start": "21:25",
       "end": "22:55",
@@ -1405,6 +1509,14 @@
       "source": "xmltv"
     },
     {
+      "title": "Canal Rugby Club – 1re édition",
+      "start": "21:39",
+      "end": "22:57",
+      "description": "Canal Rugby Club – 1re édition",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Публицистическая программа",
       "start": "22:00",
       "end": "22:30",
@@ -1417,14 +1529,6 @@
       "start": "22:00",
       "end": "23:00",
       "description": "Action from games of poker with cash at stake. Cards",
-      "genre": "",
-      "source": "xmltv"
-    },
-    {
-      "title": "Trail GR20",
-      "start": "22:04",
-      "end": "23:00",
-      "description": "Trail GR20",
       "genre": "",
       "source": "xmltv"
     },
@@ -1461,18 +1565,18 @@
       "source": "xmltv"
     },
     {
-      "title": "Публицистическая программа",
-      "start": "23:00",
-      "end": "23:30",
-      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
+      "title": "Stade Français Paris / Toulouse",
+      "start": "22:57",
+      "end": "00:55",
+      "description": "Rugby. Top 14. 12e journée Stade Français Paris / Toulouse",
       "genre": "",
       "source": "xmltv"
     },
     {
-      "title": "Marie-Jo",
+      "title": "Публицистическая программа",
       "start": "23:00",
-      "end": "00:31",
-      "description": "Marie-Jo",
+      "end": "23:30",
+      "description": "Программа, которая предлагает взглянуть в зеркало современного общества, раскрывая социальные проблемы нашего времени на конкретных примерах. Мы не просто освещаем суть каждой проблемы, но и исследуем ее истоки, чтобы понять, как ее решить. Это передача, которая ставит перед аудиторией важные вопрос",
       "genre": "",
       "source": "xmltv"
     },
@@ -1541,5 +1645,5 @@
       "source": "xmltv"
     }
   ],
-  "programs_count": 192
+  "programs_count": 205
 }

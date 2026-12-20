@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T15:11:20.331345Z",
+  "updated_at": "2026-12-20T20:58:42.253839Z",
   "date": "2026-12-20",
   "id": "top-shop-tv",
   "name": "top-shop-tv",
@@ -39,7 +39,7 @@
     {
       "title": "Телемагазин",
       "start": "04:00",
-      "end": "06:00",
+      "end": "05:00",
       "description": "",
       "genre": "",
       "source": "xmltv"
