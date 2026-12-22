@@ -5,16 +5,16 @@
   "longitude": 82.9207,
   "timezone": "Asia/Novosibirsk",
   "current": {
-    "temperature": -30.5,
-    "feels_like": -35.2,
-    "humidity": 69,
+    "temperature": -33.8,
+    "feels_like": -38.3,
+    "humidity": 77,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1041.0,
-    "wind_speed_ms": 1.1,
-    "wind_direction_deg": 338,
-    "wind_direction_text": "ССЗ",
-    "weather_code": 0,
-    "description": "Ясно"
+    "pressure_hpa": 1046.0,
+    "wind_speed_ms": 0.6,
+    "wind_direction_deg": 241,
+    "wind_direction_text": "ЗЮЗ",
+    "weather_code": 3,
+    "description": "Пасмурно"
   },
   "hourly": [
     {
@@ -61,103 +61,103 @@
     },
     {
       "time": "2026-12-22T07:00",
-      "temp": -27.1,
+      "temp": -26.6,
       "precip_prob": 0,
       "weather_code": 2
     },
     {
       "time": "2026-12-22T08:00",
-      "temp": -28.5,
+      "temp": -28.1,
       "precip_prob": 0,
       "weather_code": 1
     },
     {
       "time": "2026-12-22T09:00",
-      "temp": -29.9,
+      "temp": -29.5,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-22T10:00",
-      "temp": -31.1,
+      "temp": -30.7,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-22T11:00",
-      "temp": -31.6,
+      "temp": -31.2,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-22T12:00",
-      "temp": -31.5,
-      "precip_prob": 0,
-      "weather_code": 0
-    },
-    {
-      "time": "2026-12-22T13:00",
       "temp": -31.1,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
+      "time": "2026-12-22T13:00",
+      "temp": -29.8,
+      "precip_prob": 0,
+      "weather_code": 0
+    },
+    {
       "time": "2026-12-22T14:00",
-      "temp": -30.6,
+      "temp": -29.2,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-22T15:00",
-      "temp": -30.3,
+      "temp": -29.0,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-22T16:00",
-      "temp": -30.6,
+      "temp": -29.4,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-22T17:00",
-      "temp": -32.0,
+      "temp": -31.2,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-22T18:00",
-      "temp": -32.7,
+      "temp": -32.0,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-22T19:00",
-      "temp": -33.4,
+      "temp": -32.9,
       "precip_prob": 0,
       "weather_code": 0
     },
     {
       "time": "2026-12-22T20:00",
-      "temp": -34.3,
+      "temp": -33.5,
       "precip_prob": 0,
-      "weather_code": 2
+      "weather_code": 3
     },
     {
       "time": "2026-12-22T21:00",
-      "temp": -34.6,
+      "temp": -33.7,
       "precip_prob": 0,
-      "weather_code": 2
+      "weather_code": 3
     },
     {
       "time": "2026-12-22T22:00",
-      "temp": -34.6,
+      "temp": -33.8,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-22T23:00",
-      "temp": -34.0,
+      "temp": -33.8,
       "precip_prob": 0,
       "weather_code": 3
     }
@@ -166,7 +166,7 @@
     {
       "date": "2026-12-22",
       "temp_max": -17.6,
-      "temp_min": -34.7,
+      "temp_min": -33.9,
       "precipitation_mm": 0.1,
       "wind_max_ms": 3.1,
       "weather_code": 71,
@@ -174,58 +174,58 @@
     },
     {
       "date": "2026-12-23",
-      "temp_max": -22.3,
-      "temp_min": -34.2,
+      "temp_max": -23.2,
+      "temp_min": -34.0,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 4.2,
+      "wind_max_ms": 4.1,
       "weather_code": 3,
       "description": "Пасмурно"
     },
     {
       "date": "2026-12-24",
-      "temp_max": -13.3,
-      "temp_min": -22.4,
-      "precipitation_mm": 0.3,
-      "wind_max_ms": 5.1,
+      "temp_max": -13.2,
+      "temp_min": -23.2,
+      "precipitation_mm": 1.2,
+      "wind_max_ms": 5.2,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
     {
       "date": "2026-12-25",
-      "temp_max": -8.8,
-      "temp_min": -13.3,
-      "precipitation_mm": 1.4,
+      "temp_max": -9.1,
+      "temp_min": -13.2,
+      "precipitation_mm": 1.0,
       "wind_max_ms": 5.5,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
     {
       "date": "2026-12-26",
-      "temp_max": -6.2,
-      "temp_min": -9.3,
+      "temp_max": -7.2,
+      "temp_min": -10.7,
       "precipitation_mm": 1.6,
-      "wind_max_ms": 5.5,
-      "weather_code": 71,
-      "description": "Небольшой снег"
+      "wind_max_ms": 5.2,
+      "weather_code": 73,
+      "description": "Снег"
     },
     {
       "date": "2026-12-27",
-      "temp_max": -6.5,
-      "temp_min": -11.3,
-      "precipitation_mm": 0.1,
-      "wind_max_ms": 5.2,
+      "temp_max": -6.1,
+      "temp_min": -9.2,
+      "precipitation_mm": 0.4,
+      "wind_max_ms": 5.1,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
     {
       "date": "2026-12-28",
-      "temp_max": -4.6,
-      "temp_min": -9.8,
-      "precipitation_mm": 2.0,
-      "wind_max_ms": 5.8,
-      "weather_code": 71,
-      "description": "Небольшой снег"
+      "temp_max": -5.1,
+      "temp_min": -8.3,
+      "precipitation_mm": 2.5,
+      "wind_max_ms": 5.1,
+      "weather_code": 73,
+      "description": "Снег"
     }
   ],
-  "fetched_at": "2026-12-22T08:52:44.127166+00:00"
+  "fetched_at": "2026-12-22T16:44:55.911731+00:00"
 }
