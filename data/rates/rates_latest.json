@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-25T10:30:28.510598+00:00",
+  "updated_at": "2026-12-25T17:45:12.285389+00:00",
   "base_currency": "RUB",
   "fiat": {},
   "crypto": {
     "bitcoin": {
       "id": "bitcoin",
       "name": "Bitcoin",
-      "price_usd": 50497,
-      "price_rub": 4140811,
-      "change_24h": 4.64
+      "price_usd": 49333,
+      "price_rub": 4045335,
+      "change_24h": -0.96
     },
     "ethereum": {
       "id": "ethereum",
       "name": "Ethereum",
-      "price_usd": 1605.9,
-      "price_rub": 131685,
-      "change_24h": 2.41
+      "price_usd": 1568.16,
+      "price_rub": 128591,
+      "change_24h": -0.89
     },
     "tether": {
       "id": "tether",
       "name": "Tether",
-      "price_usd": 0.999519,
-      "price_rub": 81.96,
-      "change_24h": 0.03
+      "price_usd": 0.999592,
+      "price_rub": 81.97,
+      "change_24h": 0.01
     },
     "solana": {
       "id": "solana",
       "name": "Solana",
-      "price_usd": 62.23,
-      "price_rub": 5103.13,
-      "change_24h": 3.01
+      "price_usd": 60.8,
+      "price_rub": 4985.31,
+      "change_24h": -1.0
     },
     "ripple": {
       "id": "ripple",
       "name": "XRP",
-      "price_usd": 0.826329,
-      "price_rub": 67.76,
-      "change_24h": 4.86
+      "price_usd": 0.808769,
+      "price_rub": 66.32,
+      "change_24h": -0.54
     },
     "dogecoin": {
       "id": "dogecoin",
       "name": "Dogecoin",
-      "price_usd": 0.051049,
-      "price_rub": 4.19,
-      "change_24h": 1.29
+      "price_usd": 0.04975479,
+      "price_rub": 4.08,
+      "change_24h": -2.07
     }
   },
   "highlight": {
     "USD": 0,
     "EUR": 0,
     "CNY": 0,
-    "BTC_USD": 50497,
-    "ETH_USD": 1605.9,
+    "BTC_USD": 49333,
+    "ETH_USD": 1568.16,
     "TON_USD": 0
   }
 }
