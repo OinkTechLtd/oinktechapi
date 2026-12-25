@@ -5,13 +5,13 @@
   "longitude": 53.2114,
   "timezone": "Europe/Samara",
   "current": {
-    "temperature": -13.6,
-    "feels_like": -18.1,
-    "humidity": 72,
+    "temperature": -10.6,
+    "feels_like": -15.0,
+    "humidity": 71,
     "precipitation_mm": 0.0,
     "pressure_hpa": 1042.0,
-    "wind_speed_ms": 1.5,
-    "wind_direction_deg": 203,
+    "wind_speed_ms": 1.6,
+    "wind_direction_deg": 198,
     "wind_direction_text": "ЮЮЗ",
     "weather_code": 3,
     "description": "Пасмурно"
@@ -43,121 +43,121 @@
     },
     {
       "time": "2026-12-25T04:00",
-      "temp": -13.2,
-      "precip_prob": 0,
-      "weather_code": 3
-    },
-    {
-      "time": "2026-12-25T05:00",
-      "temp": -13.3,
-      "precip_prob": 0,
-      "weather_code": 3
-    },
-    {
-      "time": "2026-12-25T06:00",
       "temp": -13.4,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
+      "time": "2026-12-25T05:00",
+      "temp": -13.5,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
+      "time": "2026-12-25T06:00",
+      "temp": -13.5,
+      "precip_prob": 0,
+      "weather_code": 3
+    },
+    {
       "time": "2026-12-25T07:00",
-      "temp": -13.6,
+      "temp": -13.7,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T08:00",
-      "temp": -13.7,
+      "temp": -13.8,
       "precip_prob": 0,
-      "weather_code": 3
+      "weather_code": 2
     },
     {
       "time": "2026-12-25T09:00",
-      "temp": -13.8,
+      "temp": -14.1,
       "precip_prob": 0,
-      "weather_code": 3
+      "weather_code": 1
     },
     {
       "time": "2026-12-25T10:00",
-      "temp": -13.7,
+      "temp": -13.6,
       "precip_prob": 0,
-      "weather_code": 3
+      "weather_code": 1
     },
     {
       "time": "2026-12-25T11:00",
       "temp": -13.0,
       "precip_prob": 0,
-      "weather_code": 3
+      "weather_code": 2
     },
     {
       "time": "2026-12-25T12:00",
       "temp": -12.0,
       "precip_prob": 0,
-      "weather_code": 3
+      "weather_code": 2
     },
     {
       "time": "2026-12-25T13:00",
-      "temp": -11.1,
+      "temp": -11.2,
       "precip_prob": 0,
-      "weather_code": 3
+      "weather_code": 2
     },
     {
       "time": "2026-12-25T14:00",
-      "temp": -10.5,
+      "temp": -10.7,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T15:00",
-      "temp": -10.2,
+      "temp": -10.5,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T16:00",
-      "temp": -10.1,
+      "temp": -10.3,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T17:00",
-      "temp": -9.8,
+      "temp": -10.0,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T18:00",
-      "temp": -9.6,
+      "temp": -9.7,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T19:00",
-      "temp": -9.3,
+      "temp": -9.4,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T20:00",
-      "temp": -8.8,
+      "temp": -9.1,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T21:00",
-      "temp": -8.4,
+      "temp": -8.9,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T22:00",
-      "temp": -8.4,
+      "temp": -8.5,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-25T23:00",
-      "temp": -8.4,
+      "temp": -8.3,
       "precip_prob": 0,
       "weather_code": 3
     }
@@ -165,67 +165,67 @@
   "forecast_7d": [
     {
       "date": "2026-12-25",
-      "temp_max": -8.2,
-      "temp_min": -13.8,
+      "temp_max": -8.1,
+      "temp_min": -14.1,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 1.7,
+      "wind_max_ms": 1.9,
       "weather_code": 3,
       "description": "Пасмурно"
     },
     {
       "date": "2026-12-26",
-      "temp_max": -2.6,
-      "temp_min": -8.2,
-      "precipitation_mm": 0.1,
-      "wind_max_ms": 3.2,
+      "temp_max": -3.5,
+      "temp_min": -8.1,
+      "precipitation_mm": 0.2,
+      "wind_max_ms": 3.8,
       "weather_code": 66,
       "description": "Неизвестно"
     },
     {
       "date": "2026-12-27",
-      "temp_max": -2.6,
-      "temp_min": -3.6,
-      "precipitation_mm": 1.9,
+      "temp_max": -2.8,
+      "temp_min": -3.9,
+      "precipitation_mm": 5.4,
       "wind_max_ms": 3.6,
       "weather_code": 71,
       "description": "Небольшой снег"
     },
     {
       "date": "2026-12-28",
-      "temp_max": -2.3,
-      "temp_min": -5.6,
+      "temp_max": -3.4,
+      "temp_min": -9.2,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 3.5,
-      "weather_code": 77,
-      "description": "Снежная крупа"
+      "wind_max_ms": 3.2,
+      "weather_code": 3,
+      "description": "Пасмурно"
     },
     {
       "date": "2026-12-29",
-      "temp_max": -5.4,
-      "temp_min": -8.8,
-      "precipitation_mm": 0.3,
-      "wind_max_ms": 3.6,
-      "weather_code": 71,
-      "description": "Небольшой снег"
+      "temp_max": -4.5,
+      "temp_min": -9.2,
+      "precipitation_mm": 0.0,
+      "wind_max_ms": 3.3,
+      "weather_code": 3,
+      "description": "Пасмурно"
     },
     {
       "date": "2026-12-30",
-      "temp_max": -5.0,
-      "temp_min": -5.8,
-      "precipitation_mm": 3.9,
-      "wind_max_ms": 3.6,
-      "weather_code": 71,
-      "description": "Небольшой снег"
+      "temp_max": -4.8,
+      "temp_min": -7.5,
+      "precipitation_mm": 0.8,
+      "wind_max_ms": 3.4,
+      "weather_code": 3,
+      "description": "Пасмурно"
     },
     {
       "date": "2026-12-31",
-      "temp_max": -2.6,
-      "temp_min": -5.5,
-      "precipitation_mm": 0.3,
-      "wind_max_ms": 2.6,
-      "weather_code": 71,
-      "description": "Небольшой снег"
+      "temp_max": -2.5,
+      "temp_min": -4.8,
+      "precipitation_mm": 0.0,
+      "wind_max_ms": 2.8,
+      "weather_code": 77,
+      "description": "Снежная крупа"
     }
   ],
-  "fetched_at": "2026-12-25T03:05:10.933442+00:00"
+  "fetched_at": "2026-12-25T10:30:27.336020+00:00"
 }
