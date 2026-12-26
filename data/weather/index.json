@@ -1,109 +1,109 @@
 {
-  "updated_at": "2026-12-25T22:54:02.778919+00:00",
+  "updated_at": "2026-12-26T02:59:37.479045+00:00",
   "cities": [
     {
       "key": "moscow",
       "name": "Москва",
-      "temp": -3.5,
+      "temp": -3.6,
       "description": "Пасмурно",
       "url": "cities/moscow.json"
     },
     {
       "key": "spb",
       "name": "Санкт-Петербург",
-      "temp": 2.9,
-      "description": "Пасмурно",
+      "temp": 2.8,
+      "description": "Лёгкая морось",
       "url": "cities/spb.json"
     },
     {
       "key": "novosibirsk",
       "name": "Новосибирск",
-      "temp": -9.6,
+      "temp": -9.4,
       "description": "Пасмурно",
       "url": "cities/novosibirsk.json"
     },
     {
       "key": "ekaterinburg",
       "name": "Екатеринбург",
-      "temp": -6.1,
+      "temp": -5.6,
       "description": "Пасмурно",
       "url": "cities/ekaterinburg.json"
     },
     {
       "key": "kazan",
       "name": "Казань",
-      "temp": -6.9,
+      "temp": -5.9,
       "description": "Пасмурно",
       "url": "cities/kazan.json"
     },
     {
       "key": "nizhny_novgorod",
       "name": "Нижний Новгород",
-      "temp": -4.2,
+      "temp": -3.4,
       "description": "Пасмурно",
       "url": "cities/nizhny_novgorod.json"
     },
     {
       "key": "chelyabinsk",
       "name": "Челябинск",
-      "temp": -7.4,
+      "temp": -6.5,
       "description": "Пасмурно",
       "url": "cities/chelyabinsk.json"
     },
     {
       "key": "samara",
       "name": "Самара",
-      "temp": -8.0,
+      "temp": -8.7,
       "description": "Пасмурно",
       "url": "cities/samara.json"
     },
     {
       "key": "omsk",
       "name": "Омск",
-      "temp": -9.1,
-      "description": "Пасмурно",
+      "temp": -10.1,
+      "description": "Переменная облачность",
       "url": "cities/omsk.json"
     },
     {
       "key": "rostov",
       "name": "Ростов-на-Дону",
       "temp": 5.3,
-      "description": "Небольшой дождь",
+      "description": "Сильная морось",
       "url": "cities/rostov.json"
     },
     {
       "key": "ufa",
       "name": "Уфа",
-      "temp": -16.9,
-      "description": "Пасмурно",
+      "temp": -18.6,
+      "description": "Преимущественно ясно",
       "url": "cities/ufa.json"
     },
     {
       "key": "krasnodar",
       "name": "Краснодар",
-      "temp": 7.2,
-      "description": "Небольшой дождь",
+      "temp": 6.0,
+      "description": "Пасмурно",
       "url": "cities/krasnodar.json"
     },
     {
       "key": "krasnoyarsk",
       "name": "Красноярск",
-      "temp": -5.9,
-      "description": "Снег",
+      "temp": -6.3,
+      "description": "Небольшой снег",
       "url": "cities/krasnoyarsk.json"
     },
     {
       "key": "perm",
       "name": "Пермь",
-      "temp": -8.6,
+      "temp": -9.1,
       "description": "Пасмурно",
       "url": "cities/perm.json"
     },
     {
       "key": "voronezh",
       "name": "Воронеж",
-      "temp": -2.9,
-      "description": "Неизвестно",
+      "temp": -2.2,
+      "description": "Пасмурно",
       "url": "cities/voronezh.json"
     },
     {
@@ -116,21 +116,21 @@
     {
       "key": "saratov",
       "name": "Саратов",
-      "temp": -5.4,
+      "temp": -5.6,
       "description": "Пасмурно",
       "url": "cities/saratov.json"
     },
     {
       "key": "tyumen",
       "name": "Тюмень",
-      "temp": -9.1,
-      "description": "Преимущественно ясно",
+      "temp": -10.9,
+      "description": "Переменная облачность",
       "url": "cities/tyumen.json"
     },
     {
       "key": "tolyatti",
       "name": "Тольятти",
-      "temp": -5.4,
+      "temp": -6.2,
       "description": "Пасмурно",
       "url": "cities/tolyatti.json"
     },
