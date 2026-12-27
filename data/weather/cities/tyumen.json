@@ -5,14 +5,14 @@
   "longitude": 68.0,
   "timezone": "Asia/Yekaterinburg",
   "current": {
-    "temperature": -4.5,
-    "feels_like": -10.0,
-    "humidity": 86,
+    "temperature": -4.2,
+    "feels_like": -9.4,
+    "humidity": 89,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1019.0,
-    "wind_speed_ms": 4.8,
-    "wind_direction_deg": 270,
-    "wind_direction_text": "З",
+    "pressure_hpa": 1020.0,
+    "wind_speed_ms": 4.6,
+    "wind_direction_deg": 284,
+    "wind_direction_text": "ЗСЗ",
     "weather_code": 3,
     "description": "Пасмурно"
   },
@@ -20,49 +20,49 @@
     {
       "time": "2026-12-28T00:00",
       "temp": -4.5,
-      "precip_prob": 66,
+      "precip_prob": 77,
       "weather_code": 71
     },
     {
       "time": "2026-12-28T01:00",
       "temp": -4.5,
-      "precip_prob": 32,
+      "precip_prob": 46,
       "weather_code": 3
     },
     {
       "time": "2026-12-28T02:00",
       "temp": -4.3,
-      "precip_prob": 14,
+      "precip_prob": 27,
       "weather_code": 3
     },
     {
       "time": "2026-12-28T03:00",
       "temp": -4.3,
-      "precip_prob": 29,
+      "precip_prob": 33,
       "weather_code": 71
     },
     {
       "time": "2026-12-28T04:00",
       "temp": -4.2,
-      "precip_prob": 60,
+      "precip_prob": 50,
       "weather_code": 71
     },
     {
       "time": "2026-12-28T05:00",
       "temp": -4.2,
-      "precip_prob": 76,
+      "precip_prob": 57,
       "weather_code": 3
     },
     {
       "time": "2026-12-28T06:00",
       "temp": -4.0,
-      "precip_prob": 58,
+      "precip_prob": 42,
       "weather_code": 3
     },
     {
       "time": "2026-12-28T07:00",
       "temp": -3.9,
-      "precip_prob": 25,
+      "precip_prob": 18,
       "weather_code": 3
     },
     {
@@ -227,5 +227,5 @@
       "description": "Ясно"
     }
   ],
-  "fetched_at": "2026-12-27T19:46:00.951435+00:00"
+  "fetched_at": "2026-12-27T23:52:06.003994+00:00"
 }
