@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T19:21:24.847981Z",
-  "date": "2026-12-27",
+  "updated_at": "2026-12-28T00:28:20.492579Z",
+  "date": "2026-12-28",
   "id": "epik-drama",
   "name": "epik-drama",
   "programs": [
@@ -47,7 +47,7 @@
     {
       "title": "т/с Хардакры 2 ┊ 4",
       "start": "05:30",
-      "end": "07:30",
+      "end": "06:30",
       "description": "",
       "genre": "",
       "source": "xmltv"

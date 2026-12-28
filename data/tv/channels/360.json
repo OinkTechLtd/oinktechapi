@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T19:21:24.847981Z",
-  "date": "2026-12-27",
+  "updated_at": "2026-12-28T00:28:20.492579Z",
+  "date": "2026-12-28",
   "id": "360",
   "name": "360°",
   "programs": [
@@ -231,7 +231,7 @@
     {
       "title": "Самое вкусное 360",
       "start": "03:20",
-      "end": "05:20",
+      "end": "07:10",
       "description": "",
       "genre": "",
       "source": "xmltv"
@@ -517,6 +517,14 @@
       "source": "xmltv"
     },
     {
+      "title": "Дача 360",
+      "start": "07:10",
+      "end": "07:55",
+      "description": "",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
       "title": "Kung Fu Panda: Izcilības leģendas",
       "start": "07:10",
       "end": "07:35",
@@ -593,6 +601,14 @@
       "start": "07:51",
       "end": "08:53",
       "description": "Название кулинарного фуд-тревел-шоу с участием шеф-повара и фуд-блогера Коте Оганезова",
+      "genre": "",
+      "source": "xmltv"
+    },
+    {
+      "title": "Вкусно 360",
+      "start": "07:55",
+      "end": "10:05",
+      "description": "",
       "genre": "",
       "source": "xmltv"
     },
@@ -1589,5 +1605,5 @@
       "source": "xmltv"
     }
   ],
-  "programs_count": 198
+  "programs_count": 200
 }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T19:21:24.847981Z",
-  "date": "2026-12-27",
+  "updated_at": "2026-12-28T00:28:20.492579Z",
+  "date": "2026-12-28",
   "id": "pro-vsio",
   "name": "pro-vsio",
   "programs": [
@@ -63,7 +63,7 @@
     {
       "title": "Художній фільм",
       "start": "22:00",
-      "end": "00:00",
+      "end": "07:00",
       "description": "",
       "genre": "",
       "source": "xmltv"
