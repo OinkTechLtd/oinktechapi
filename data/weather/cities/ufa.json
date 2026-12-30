@@ -5,12 +5,12 @@
   "longitude": 55.9721,
   "timezone": "Asia/Yekaterinburg",
   "current": {
-    "temperature": -9.8,
-    "feels_like": -14.3,
-    "humidity": 76,
+    "temperature": -8.5,
+    "feels_like": -12.7,
+    "humidity": 79,
     "precipitation_mm": 0.0,
-    "pressure_hpa": 1034.0,
-    "wind_speed_ms": 1.8,
+    "pressure_hpa": 1035.0,
+    "wind_speed_ms": 1.6,
     "wind_direction_deg": 158,
     "wind_direction_text": "ЮЮВ",
     "weather_code": 3,
@@ -85,39 +85,39 @@
     },
     {
       "time": "2026-12-30T11:00",
-      "temp": -10.4,
+      "temp": -9.9,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-30T12:00",
-      "temp": -8.2,
+      "temp": -8.0,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-30T13:00",
-      "temp": -7.2,
+      "temp": -6.8,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-30T14:00",
-      "temp": -6.5,
+      "temp": -6.0,
       "precip_prob": 0,
-      "weather_code": 2
+      "weather_code": 0
     },
     {
       "time": "2026-12-30T15:00",
-      "temp": -6.0,
+      "temp": -5.8,
       "precip_prob": 0,
-      "weather_code": 3
+      "weather_code": 0
     },
     {
       "time": "2026-12-30T16:00",
       "temp": -6.1,
       "precip_prob": 0,
-      "weather_code": 1
+      "weather_code": 0
     },
     {
       "time": "2026-12-30T17:00",
@@ -129,23 +129,23 @@
       "time": "2026-12-30T18:00",
       "temp": -7.2,
       "precip_prob": 0,
-      "weather_code": 2
+      "weather_code": 1
     },
     {
       "time": "2026-12-30T19:00",
-      "temp": -7.7,
+      "temp": -7.8,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-30T20:00",
-      "temp": -8.4,
+      "temp": -8.5,
       "precip_prob": 0,
       "weather_code": 3
     },
     {
       "time": "2026-12-30T21:00",
-      "temp": -9.0,
+      "temp": -9.1,
       "precip_prob": 0,
       "weather_code": 2
     },
@@ -159,73 +159,73 @@
       "time": "2026-12-30T23:00",
       "temp": -9.9,
       "precip_prob": 0,
-      "weather_code": 0
+      "weather_code": 1
     }
   ],
   "forecast_7d": [
     {
       "date": "2026-12-30",
-      "temp_max": -6.0,
+      "temp_max": -5.8,
       "temp_min": -16.4,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 2.5,
+      "wind_max_ms": 2.8,
       "weather_code": 3,
       "description": "Пасмурно"
     },
     {
       "date": "2026-12-31",
-      "temp_max": -10.1,
-      "temp_min": -16.6,
+      "temp_max": -10.2,
+      "temp_min": -17.1,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 1.5,
+      "wind_max_ms": 1.4,
       "weather_code": 45,
       "description": "Туман"
     },
     {
       "date": "2027-01-01",
-      "temp_max": -16.6,
-      "temp_min": -22.2,
-      "precipitation_mm": 0.0,
-      "wind_max_ms": 0.6,
-      "weather_code": 45,
-      "description": "Туман"
-    },
-    {
-      "date": "2027-01-02",
-      "temp_max": -21.8,
-      "temp_min": -27.2,
+      "temp_max": -17.1,
+      "temp_min": -21.9,
       "precipitation_mm": 0.0,
       "wind_max_ms": 0.8,
       "weather_code": 45,
       "description": "Туман"
     },
     {
-      "date": "2027-01-03",
-      "temp_max": -17.7,
-      "temp_min": -25.2,
+      "date": "2027-01-02",
+      "temp_max": -20.6,
+      "temp_min": -25.7,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 1.1,
+      "wind_max_ms": 0.6,
       "weather_code": 45,
       "description": "Туман"
     },
     {
-      "date": "2027-01-04",
-      "temp_max": -11.3,
-      "temp_min": -24.8,
+      "date": "2027-01-03",
+      "temp_max": -19.9,
+      "temp_min": -26.2,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 2.6,
-      "weather_code": 48,
-      "description": "Иней"
+      "wind_max_ms": 0.9,
+      "weather_code": 2,
+      "description": "Переменная облачность"
+    },
+    {
+      "date": "2027-01-04",
+      "temp_max": -9.3,
+      "temp_min": -23.8,
+      "precipitation_mm": 0.0,
+      "wind_max_ms": 1.9,
+      "weather_code": 3,
+      "description": "Пасмурно"
     },
     {
       "date": "2027-01-05",
-      "temp_max": -11.6,
-      "temp_min": -18.1,
+      "temp_max": -12.3,
+      "temp_min": -16.6,
       "precipitation_mm": 0.0,
-      "wind_max_ms": 1.4,
-      "weather_code": 3,
-      "description": "Пасмурно"
+      "wind_max_ms": 1.0,
+      "weather_code": 45,
+      "description": "Туман"
     }
   ],
-  "fetched_at": "2026-12-30T06:23:56.235236+00:00"
+  "fetched_at": "2026-12-30T15:08:17.535489+00:00"
 }
